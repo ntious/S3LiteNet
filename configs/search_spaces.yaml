@@ -1,0 +1,94 @@
+# Hyperparameter selection (paper Section 4.2).
+# Optuna TPE (seed 42) + median pruner, 40 trials per model family, objective = validation AUROC,
+# UNSW-NB15 training/validation partitions only (seed 42). Selected values are written to
+# configs/selected/<model>.yaml and then frozen for every dataset and seed.
+#
+# Dense baselines differ only in the width grid and trainable-parameter cap:
+#   mlp                 wider grid, <= 5,000 parameters
+#   compact_mlp         compact grid h1 in {8..24}, h2 in {4..12}, <= 1,000 parameters
+#   param_matched_mlp   compact grid, <= 400 parameters (S3LiteNet itself has 313)
+# S3LiteNet ablations (No-ASB, No-SSA) are not tuned; they reuse S3LiteNet's selected values.
+
+tuning:
+  dataset: unsw_nb15
+  seed: 42
+  n_trials: 40
+  sampler_seed: 42
+  pruner: {n_startup_trials: 10, n_warmup_steps: 0}
+  epochs: 12
+  patience: 4
+
+common_neural: &common_neural
+  lr: {type: float, low: 5.0e-4, high: 5.0e-3, log: true}
+  use_weight_decay: {type: categorical, choices: [0, 1]}
+  weight_decay: {type: float, low: 1.0e-8, high: 1.0e-4, log: true, if: use_weight_decay}
+  batch_size: {type: categorical, choices: [128, 256, 512]}
+  dropout: {type: float, low: 0.0, high: 0.3}
+
+models:
+  s3litenet:
+    # Architecture fixed at the canonical 12 -> 12 -> 6 -> 1 network (313 trainable parameters, Section 3);
+    # only training hyperparameters are tuned. Baselines additionally search widths under their caps.
+    max_params: 400
+    widths: {h1: [12], h2: [6]}
+    params:
+      <<: *common_neural
+      reg_scale: {type: float, low: 1.0e-4, high: 5.0e-3, log: true}   # mask-regularisation coefficient
+    # The mask threshold tau does not affect the soft-mask path used by the objective, so it is not
+    # tuned here. It is selected afterwards on validation data (grid 0.40-0.70) for the secondary
+    # thresholded-mask analysis only (src/s3litenet/experiment.py).
+
+  s3litenet_plus:
+    # Improved variant, reported separately (Section "S3LiteNet+"): S3LiteNet plus a learnable per-feature
+    # input companding layer (12 extra parameters, 325 in total). Same protocol and trial budget.
+    max_params: 400
+    widths: {h1: [12], h2: [6]}
+    params:
+      <<: *common_neural
+      reg_scale: {type: float, low: 1.0e-4, high: 5.0e-3, log: true}
+      companding_init_log_k: {type: float, low: 0.0, high: 6.0}
+
+  mlp:
+    max_params: 5000
+    widths: {h1: [16, 24, 32, 48, 64], h2: [8, 12, 16, 24, 32]}
+    params: *common_neural
+
+  compact_mlp:
+    max_params: 1000
+    widths: {h1: [8, 12, 16, 24], h2: [4, 6, 8, 12]}
+    params: *common_neural
+
+  param_matched_mlp:
+    max_params: 400
+    widths: {h1: [8, 12, 16, 24], h2: [4, 6, 8, 12]}
+    params: *common_neural
+
+  tabnet:
+    max_params: 50000
+    params:
+      n_d: {type: categorical, choices: [4, 8, 12, 16]}
+      n_a: {type: categorical, choices: [4, 8, 12, 16]}
+      n_steps: {type: categorical, choices: [3, 4, 5]}
+      gamma: {type: float, low: 1.2, high: 2.0}
+      n_independent: {type: categorical, choices: [1, 2, 3]}
+      n_shared: {type: categorical, choices: [1, 2, 3]}
+      batch_size: {type: categorical, choices: [256, 512, 1024]}
+      virtual_batch_size: {type: categorical, choices: [64, 128, 256]}
+      lambda_sparse: {type: float, low: 1.0e-6, high: 1.0e-3, log: true}
+      lr: {type: float, low: 5.0e-4, high: 5.0e-3, log: true}
+      use_weight_decay: {type: categorical, choices: [0, 1]}
+      weight_decay: {type: float, low: 1.0e-8, high: 1.0e-4, log: true, if: use_weight_decay}
+
+  lightgbm:
+    params:
+      n_estimators: {type: int, low: 50, high: 800, step: 50}
+      learning_rate: {type: float, low: 1.0e-3, high: 0.3, log: true}
+      num_leaves: {type: int, low: 8, high: 256, step: 8}
+      max_depth: {type: int, low: -1, high: 16}
+      min_child_samples: {type: int, low: 5, high: 200, step: 5}
+      reg_lambda: {type: float, low: 1.0e-8, high: 10.0, log: true}
+      reg_alpha: {type: float, low: 1.0e-8, high: 10.0, log: true}
+      subsample: {type: float, low: 0.6, high: 1.0}
+      colsample_bytree: {type: float, low: 0.6, high: 1.0}
+    fixed:
+      subsample_freq: 1        # makes `subsample` effective (row bagging every iteration)

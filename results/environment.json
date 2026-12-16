@@ -1,0 +1,14 @@
+{
+  "python": "3.12.13",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "cpu_count": 28,
+  "torch": "2.6.0+cpu",
+  "numpy": "2.2.6",
+  "scikit_learn": "1.6.1",
+  "pandas": "2.2.3",
+  "lightgbm": "4.6.0",
+  "shap": "0.47.2",
+  "optuna": "4.3.0",
+  "scipy": "1.15.3"
+}

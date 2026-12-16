@@ -1,0 +1,26 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install (CPU-only PyTorch, pinned environment)
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements-lock.txt --extra-index-url https://download.pytorch.org/whl/cpu
+          pip install -e . --no-deps
+      - name: Lint
+        run: ruff check src tests
+      - name: Unit tests (data-dependent tests skip without downloaded data)
+        run: pytest

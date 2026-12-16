@@ -39,8 +39,9 @@ recognized filename.
 
 ## Security Invariants
 
-- Dynamic model loading must remain restricted to reviewed, allowlisted files
-  inside the trusted model directory.
+- Model checkpoints must be deserialized safely: PyTorch checkpoints are
+  loaded with `torch.load(..., weights_only=True)` (tensors only) and LightGBM
+  models from their plain-text format. No pickle-based loading is used.
 - User-controlled paths must not escape intended project or output
   directories.
 - Untrusted model or dataset formats must not trigger arbitrary code

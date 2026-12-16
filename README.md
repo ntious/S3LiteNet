@@ -1,65 +1,176 @@
-# 🧠 S3LiteNet: Lightweight Sparse Neural Models for Real-Time Edge-Based Anomaly Detection
+# S3LiteNet
 
-**S3LiteNet** is a multi-phase research and development initiative aimed at advancing lightweight neural network models for anomaly detection at the edge, particularly in Information-Centric Networking (ICN) and IoT contexts. This repository documents the full pipeline — from systematic literature review to benchmarking, and ultimately the design of a custom sparse model optimized for edge deployment.
+Code, configurations, trained checkpoints and the full evaluation pipeline for **S3LiteNet**: a compact
+anomaly classifier for processed network-flow records, with 313 trainable parameters.
 
----
+S3LiteNet stacks two *Adaptive Sparse Blocks*, each a linear layer followed by a global learned channel
+mask and a *Self-Shaping Activation*, and ends in a linear classifier. The repository reproduces every
+reported number from public data with one command per stage:
 
-## 🔍 Project Overview
+- predictive performance on four datasets, five seeds each;
+- matched-seed statistics, calibration and bootstrap intervals;
+- ablations;
+- controlled input degradation;
+- parameter, MAC and size accounting;
+- batch-one host-CPU latency;
+- an INT8 check.
 
-| Phase | Title | Status | Focus |
-|-------|-------|--------|-------|
-| **1** | Systematic Literature Review | 90% Complete | Analyze trends, gaps, and deployment barriers in existing edge-based lightweight models |
-| **2** | Benchmarking Study | Complete | Compare CNN, LSTM, GRU, Transformer, and hybrids across accuracy, latency, memory, and model size |
-| **3** | S3LiteNet Development | In Progress | Design a custom sparse neural network optimized for edge inference with explainability |
+> **Scope.** The evaluation starts at an already-processed flow record and ends at an anomaly score.
+> Latency figures are *batch-one host-CPU forward-call latency* on one reference machine. They are not
+> end-to-end IDS response times or measurements on IoT hardware.
 
----
+## Quick start
 
-## 📁 Repository Structure
+```bash
+git clone <this repository> && cd S3LiteNet
+python -m venv .venv && source .venv/bin/activate          # Windows: .venv\Scripts\activate
+pip install -r requirements-lock.txt --extra-index-url https://download.pytorch.org/whl/cpu
+pip install -e . --no-deps
+pytest                                                     # unit tests
 
-```
-S3LiteNet/
-│
-├── Phase_1_Literature_Review/     # PRISMA protocol, extracted data, and analysis scripts
-├── Phase_2_Comparative_Study/       # Source code for training, evaluating, and profiling models
-├── Phase_3_S3LiteNet_Model/       # Work-in-progress implementation of the S3LiteNet architecture
-├── paper/                         # IEEE manuscript, pre-print, and related figures
-├── results/                       # Aggregated benchmarking results and visualizations
-└── README.md                      # You're here!
-```
-
----
-
-## 📌 Research Goals
-
-- ⚡ **Efficiency**: Reduce computational and memory overhead for real-time inference.
-- 🔍 **Explainability**: Enhance transparency through integrated XAI techniques (e.g., SHAP, attention).
-- 🛰️ **Deployment**: Support deployment in ICN and IoT environments with limited connectivity.
-- 🧠 **Adaptability**: Address concept drift, data imbalance, and edge-device heterogeneity.
-
----
-
-## 📝 How to Cite
-
-If you use this repository, please cite our preprint:
-
-> Nti et al. “Evaluating Lightweight Neural Models for Edge-Based Anomaly Detection: Performance and Efficiency Trade-offs.” *Research Square Preprint* (2025). [https://doi.org/10.21203/rs.3.rs-7138288/v1](https://doi.org/10.21203/rs.3.rs-7138288/v1)
-
-To cite the software release, use the archived version: [S3LiteNet v1.0.0](https://github.com/ntious/S3LiteNet/releases/tag/v1.0.0), Zenodo DOI [10.5281/zenodo.24046713](https://doi.org/10.5281/zenodo.24046713). The DOI for the project across versions is [10.5281/zenodo.24046712](https://doi.org/10.5281/zenodo.24046712).
-
-**BibTeX:**
-```bibtex
-@article{asiedu2025s3litenet,
-  title={Evaluating Lightweight Neural Models for Edge-Based Anomaly Detection: Performance and Efficiency Trade-offs},
-  author={Nti and Others},
-  journal={Research Square},
-  year={2025},
-  doi={10.21203/rs.3.rs-7138288/v1}
-}
+s3litenet prepare       # download pinned public data, clean, de-duplicate, split, select 12 features
+s3litenet run           # train + evaluate + degradation: 4 datasets x 9 models x 5 seeds
+s3litenet efficiency    # parameters, MACs, state-dict size, INT8, batch-one latency (UNSW-NB15)
+s3litenet report        # statistics, tables -> results/tables, figures -> results/figures
 ```
 
----
+- **Selected hyperparameters:** stored in `configs/selected/`. To re-run the selection itself, run
+  `s3litenet tune` before `run`.
+- **Subsets:** every stage accepts `--datasets`, `--models`, `--seeds` and `--workers`.
+- **Further detail:** runtimes and determinism notes are in [docs/REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md).
 
-## 🧪 Publications and Manuscripts
+## Repository layout
 
-- 📄 IEEE Manuscript (Under Review): `paper/IEEE Manuscript_draft_R2.pdf`
-- 📄 Preprint (Published): [`paper_pre_print.pdf`](https://assets-eu.researchsquare.com/files/rs-7138288/v1_covered_dcf2375f-29da-45bd-b2a9-6d4f1f76dc9d.pdf?c=1752753911)
+```
+configs/
+  datasets.yaml          pinned sources, cleaning and split rules, feature-selection settings
+  search_spaces.yaml     hyperparameter search spaces and parameter caps
+  selected/              hyperparameters selected on UNSW-NB15 validation data (frozen)
+src/s3litenet/
+  models/                S3LiteNet (+ ablations, S3LiteNet+), MLP baselines, TabNet, LightGBM
+  data.py                Section 4.1 preprocessing        training.py     Sections 3.7 / 4.4
+  tuning.py              Section 4.2 Optuna selection     evaluation.py   thresholds, metrics, calibration
+  degradation.py         Section 4.8                      efficiency.py   Section 4.7 + INT8
+  stats.py, report.py    Section 4.9, tables, figures     cli.py          `s3litenet <stage>`
+results/
+  tables/  figures/      every table and figure, generated by `s3litenet report`
+  runs/                  per-run checkpoints, metrics, degradation curves, hyperparameters
+  efficiency/            latency per round and per call, static sizes, INT8 results, environment
+  tuning/                every Optuna trial
+docs/  METHODS.md (paper → code), DATA.md (sources, cleaning, overlap), REPRODUCIBILITY.md
+tests/                   architecture facts (313 params, 222 MACs), metric and leakage checks
+```
+
+## Models compared
+
+| Model | Description | Trainable parameters |
+|---|---|---|
+| **S3LiteNet** | 12 → 12 → 6 → 1, ASB + SSA, soft masks at inference | 313 |
+| S3LiteNet (No-ASB) / (No-SSA) | ablations | 241 / 259 |
+| S3LiteNet+ | S3LiteNet with learnable per-feature input companding; reported separately | 325 |
+| MLP / Compact MLP / Param-matched MLP | ReLU MLPs tuned under caps of 5,000 / 1,000 / 400 parameters | see results |
+| TabNet | attentive tabular network, ≤ 50,000 parameters | see results |
+| LightGBM | gradient-boosted trees | — |
+
+All models share the following protocol:
+- the same processed data and 12 features;
+- the same class weighting;
+- the same validation-F1 threshold rule;
+- the same five seeds (13, 21, 42, 87, 101).
+
+## Results
+
+<!-- RESULTS:START -->
+Five-seed mean ± SD on the held-out test split. Every model uses the validation-selected threshold. Generated by `s3litenet report`; the full tables are in `results/tables/`.
+
+**UNSW-NB15**
+
+| Model                   | Params   | AUROC           | AUPRC           | F1              | BRIER           | ECE             |
+|:------------------------|:---------|:----------------|:----------------|:----------------|:----------------|:----------------|
+| S3LiteNet               | 313      | 0.9211 ± 0.0009 | 0.8829 ± 0.0015 | 0.8278 ± 0.0010 | 0.1104 ± 0.0015 | 0.0311 ± 0.0103 |
+| S3LiteNet (No-ASB)      | 241      | 0.9229 ± 0.0020 | 0.8873 ± 0.0037 | 0.8284 ± 0.0054 | 0.1100 ± 0.0030 | 0.0368 ± 0.0108 |
+| S3LiteNet (No-SSA)      | 259      | 0.9239 ± 0.0016 | 0.8890 ± 0.0028 | 0.8294 ± 0.0016 | 0.1106 ± 0.0021 | 0.0413 ± 0.0096 |
+| MLP                     | 1,889    | 0.9328 ± 0.0024 | 0.9040 ± 0.0043 | 0.8359 ± 0.0009 | 0.1030 ± 0.0015 | 0.0339 ± 0.0056 |
+| Compact MLP             | 269      | 0.9255 ± 0.0016 | 0.8920 ± 0.0031 | 0.8301 ± 0.0007 | 0.1080 ± 0.0006 | 0.0345 ± 0.0071 |
+| Param-matched MLP       | 353      | 0.9260 ± 0.0015 | 0.8927 ± 0.0022 | 0.8316 ± 0.0010 | 0.1078 ± 0.0019 | 0.0374 ± 0.0080 |
+| TabNet                  | 9,240    | 0.9218 ± 0.0028 | 0.8859 ± 0.0062 | 0.8282 ± 0.0020 | 0.1137 ± 0.0034 | 0.0571 ± 0.0153 |
+| LightGBM                | —        | 0.9599 ± 0.0001 | 0.9447 ± 0.0002 | 0.8641 ± 0.0009 | 0.0804 ± 0.0001 | 0.0212 ± 0.0001 |
+| S3LiteNet+ (companding) | 325      | 0.9274 ± 0.0006 | 0.8944 ± 0.0016 | 0.8398 ± 0.0002 | 0.1030 ± 0.0006 | 0.0316 ± 0.0043 |
+
+**NSL-KDD**
+
+| Model                   | Params   | AUROC           | AUPRC           | F1              | BRIER           | ECE             |
+|:------------------------|:---------|:----------------|:----------------|:----------------|:----------------|:----------------|
+| S3LiteNet               | 313      | 0.9838 ± 0.0008 | 0.9849 ± 0.0008 | 0.9304 ± 0.0041 | 0.0480 ± 0.0020 | 0.0123 ± 0.0046 |
+| S3LiteNet (No-ASB)      | 241      | 0.9846 ± 0.0004 | 0.9855 ± 0.0004 | 0.9339 ± 0.0025 | 0.0463 ± 0.0008 | 0.0102 ± 0.0029 |
+| S3LiteNet (No-SSA)      | 259      | 0.9840 ± 0.0008 | 0.9850 ± 0.0006 | 0.9321 ± 0.0030 | 0.0472 ± 0.0012 | 0.0093 ± 0.0032 |
+| MLP                     | 1,889    | 0.9881 ± 0.0003 | 0.9889 ± 0.0003 | 0.9436 ± 0.0007 | 0.0400 ± 0.0006 | 0.0100 ± 0.0028 |
+| Compact MLP             | 269      | 0.9848 ± 0.0004 | 0.9858 ± 0.0004 | 0.9349 ± 0.0024 | 0.0461 ± 0.0008 | 0.0127 ± 0.0021 |
+| Param-matched MLP       | 353      | 0.9855 ± 0.0007 | 0.9865 ± 0.0007 | 0.9363 ± 0.0025 | 0.0451 ± 0.0014 | 0.0117 ± 0.0031 |
+| TabNet                  | 9,240    | 0.9863 ± 0.0013 | 0.9870 ± 0.0012 | 0.9376 ± 0.0034 | 0.0436 ± 0.0023 | 0.0089 ± 0.0034 |
+| LightGBM                | —        | 0.9998 ± 0.0000 | 0.9998 ± 0.0000 | 0.9937 ± 0.0002 | 0.0046 ± 0.0001 | 0.0023 ± 0.0000 |
+| S3LiteNet+ (companding) | 325      | 0.9864 ± 0.0005 | 0.9872 ± 0.0004 | 0.9385 ± 0.0019 | 0.0437 ± 0.0005 | 0.0130 ± 0.0020 |
+
+**CIC-IDS2017**
+
+| Model                   | Params   | AUROC           | AUPRC           | F1              | BRIER           | ECE             |
+|:------------------------|:---------|:----------------|:----------------|:----------------|:----------------|:----------------|
+| S3LiteNet               | 313      | 0.9887 ± 0.0025 | 0.9558 ± 0.0070 | 0.9104 ± 0.0258 | 0.0503 ± 0.0103 | 0.0719 ± 0.0117 |
+| S3LiteNet (No-ASB)      | 241      | 0.9903 ± 0.0035 | 0.9625 ± 0.0119 | 0.9261 ± 0.0151 | 0.0444 ± 0.0123 | 0.0661 ± 0.0138 |
+| S3LiteNet (No-SSA)      | 259      | 0.9897 ± 0.0041 | 0.9582 ± 0.0161 | 0.9045 ± 0.0403 | 0.0449 ± 0.0125 | 0.0668 ± 0.0115 |
+| MLP                     | 1,889    | 0.9887 ± 0.0059 | 0.9453 ± 0.0385 | 0.9000 ± 0.0441 | 0.0467 ± 0.0108 | 0.0671 ± 0.0088 |
+| Compact MLP             | 269      | 0.9907 ± 0.0039 | 0.9557 ± 0.0256 | 0.9122 ± 0.0375 | 0.0421 ± 0.0101 | 0.0625 ± 0.0078 |
+| Param-matched MLP       | 353      | 0.9888 ± 0.0076 | 0.9450 ± 0.0396 | 0.8969 ± 0.0537 | 0.0402 ± 0.0140 | 0.0578 ± 0.0128 |
+| TabNet                  | 9,240    | 0.9893 ± 0.0032 | 0.9543 ± 0.0152 | 0.8999 ± 0.0378 | 0.0354 ± 0.0120 | 0.0496 ± 0.0183 |
+| LightGBM                | —        | 0.9988 ± 0.0000 | 0.9915 ± 0.0000 | 0.9693 ± 0.0000 | 0.0131 ± 0.0000 | 0.0179 ± 0.0000 |
+| S3LiteNet+ (companding) | 325      | 0.9961 ± 0.0009 | 0.9815 ± 0.0031 | 0.9457 ± 0.0049 | 0.0223 ± 0.0042 | 0.0328 ± 0.0087 |
+
+**TON-IoT**
+
+| Model                   | Params   | AUROC           | AUPRC           | F1              | BRIER           | ECE             |
+|:------------------------|:---------|:----------------|:----------------|:----------------|:----------------|:----------------|
+| S3LiteNet               | 313      | 0.9645 ± 0.0043 | 0.9829 ± 0.0024 | 0.9538 ± 0.0026 | 0.0579 ± 0.0009 | 0.0571 ± 0.0051 |
+| S3LiteNet (No-ASB)      | 241      | 0.9647 ± 0.0042 | 0.9820 ± 0.0010 | 0.9558 ± 0.0032 | 0.0539 ± 0.0036 | 0.0576 ± 0.0030 |
+| S3LiteNet (No-SSA)      | 259      | 0.9646 ± 0.0034 | 0.9822 ± 0.0008 | 0.9558 ± 0.0031 | 0.0539 ± 0.0034 | 0.0568 ± 0.0029 |
+| MLP                     | 1,889    | 0.9663 ± 0.0041 | 0.9839 ± 0.0012 | 0.9575 ± 0.0001 | 0.0513 ± 0.0013 | 0.0475 ± 0.0068 |
+| Compact MLP             | 269      | 0.9634 ± 0.0040 | 0.9822 ± 0.0031 | 0.9569 ± 0.0013 | 0.0537 ± 0.0036 | 0.0548 ± 0.0045 |
+| Param-matched MLP       | 353      | 0.9651 ± 0.0035 | 0.9832 ± 0.0011 | 0.9569 ± 0.0014 | 0.0538 ± 0.0023 | 0.0565 ± 0.0054 |
+| TabNet                  | 9,240    | 0.9591 ± 0.0133 | 0.9795 ± 0.0046 | 0.9559 ± 0.0035 | 0.0648 ± 0.0149 | 0.0971 ± 0.0514 |
+| LightGBM                | —        | 0.9995 ± 0.0000 | 0.9998 ± 0.0000 | 0.9961 ± 0.0001 | 0.0049 ± 0.0001 | 0.0034 ± 0.0002 |
+| S3LiteNet+ (companding) | 325      | 0.9769 ± 0.0014 | 0.9889 ± 0.0003 | 0.9742 ± 0.0010 | 0.0423 ± 0.0061 | 0.0416 ± 0.0061 |
+
+**Implementation measures (UNSW-NB15 checkpoints).** Latency is batch-one host-CPU forward-call latency (µs), over 10 rounds × 5 checkpoints of 1,000 timed calls. LightGBM `predict` is a separate interface group, not a like-for-like forward call.
+
+| Model                   | Variant   | Params   | Dense linear MACs   | State-dict bytes   | p50 µs (mean ± SD of rounds)   | p95 µs (mean ± SD of rounds)   | p50 µs median [min–max]   |
+|:------------------------|:----------|:---------|:--------------------|:-------------------|:-------------------------------|:-------------------------------|:--------------------------|
+| S3LiteNet               | soft      | 313      | 222                 | 5804               | 49.9 ± 2.2                     | 60.0 ± 7.9                     | 49.8 [47.1–58.4]          |
+| S3LiteNet+ (companding) | float32   | 325      | 222                 | 6057               | 62.2 ± 2.0                     | 78.8 ± 13.6                    | 62.2 [58.5–70.7]          |
+| MLP                     | float32   | 1889     | 1808                | 9928               | 25.5 ± 1.8                     | 32.1 ± 13.1                    | 25.0 [23.2–35.1]          |
+| Compact MLP             | float32   | 269      | 248                 | 3528               | 25.1 ± 0.9                     | 30.5 ± 3.8                     | 25.1 [23.7–27.6]          |
+| Param-matched MLP       | float32   | 353      | 328                 | 3848               | 25.4 ± 1.0                     | 31.7 ± 5.9                     | 25.3 [23.8–28.3]          |
+| TabNet                  | float32   | 9240     | 11680               | 91972              | 935.8 ± 34.1                   | 1414.0 ± 205.3                 | 936.1 [895.8–1126.8]      |
+| LightGBM                | native    | —        | —                   | —                  | 26.1 ± 1.0                     | 31.8 ± 2.7                     | 25.9 [24.7–29.3]          |
+
+Paired tests, ablations, calibration, bootstrap intervals, degradation, thresholded masks, novel-test-row and INT8 analyses: `results/tables/`. Figures: `results/figures/`.
+<!-- RESULTS:END -->
+
+## Data
+
+The datasets are not redistributed. `s3litenet prepare` downloads UNSW-NB15, NSL-KDD, CIC-IDS2017 and
+TON_IoT from public mirrors at pinned revisions. [docs/DATA.md](docs/DATA.md) covers:
+- the sources and the citations each dataset requires;
+- the cleaning steps, including exact-duplicate removal before splitting;
+- the residual overlap that remains after projecting to 12 features.
+
+## Citation and licence
+
+Code is released under the MIT licence (see `LICENSE`). If you use it, please cite the accompanying
+article (see `CITATION.cff`).
+
+## Version history
+
+This repository previously held an earlier version of the S3LiteNet code (release `v1.0.0` and the
+commits before it). That version is superseded by the pipeline above, which adds exact-duplicate
+removal, leakage-safe column handling, five seeds on every dataset, a parameter-matched baseline,
+and matched scoring and timing paths. The earlier version remains available in the Git history and
+its release for reference, but it does not reproduce the current results.

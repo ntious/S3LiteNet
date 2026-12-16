@@ -1,0 +1,69 @@
+# Dataset sources and cleaning rules (paper Section 4.1).
+#
+# Raw data are downloaded from the public Hugging Face mirrors below at a pinned revision and are
+# NOT redistributed in this repository. Each dataset's own licence/terms of use apply.
+#
+# Cleaning order (src/s3litenet/data.py):
+#   normalise column names -> binary label -> dataset type fixes -> drop identifier/label-adjacent
+#   columns -> inf -> NaN, numeric coercion -> drop >=50% missing -> drop constant columns ->
+#   REMOVE EXACT DUPLICATE RECORDS -> stratified 70/10/20 split (random_state 42) ->
+#   train-only median/mode imputation, one-hot, min-max scaling -> train-only RF+SHAP top-12.
+
+split:
+  random_state: 42
+  train: 0.70
+  val: 0.10
+  test: 0.20
+  deduplicate: true           # exact duplicates (all retained columns incl. label) removed before splitting
+
+cleaning:
+  missingness_drop_threshold: 0.50
+  numeric_coercion_min_fraction: 0.95
+
+feature_selection:
+  top_k: 12
+  rf_n_estimators: 200
+  rf_max_depth: 8
+  max_samples: 60000
+  random_state: 42
+
+datasets:
+  unsw_nb15:
+    repo: wwydmanski/UNSW-NB15
+    revision: 961c58a6aab1f4736f6a34be968d672a515a886e
+    files: [train.parquet, test.parquet]
+    label: label
+    # attack_cat is the attack-family label (label-adjacent). This mirror has no record-id column.
+    drop: [attack_cat]
+
+  nsl_kdd:
+    repo: Mireu-Lab/NSL-KDD
+    revision: e755a229b5c65c7dd6a3714fd20b25558713543c
+    files: [train.csv, test.csv]
+    label: class
+    binary_columns: [land, logged_in, is_host_login, is_guest_login, root_shell]
+    drop: []
+
+  cic_ids2017:
+    repo: c01dsnap/CIC-IDS2017
+    revision: 4e9edfa727f800b6f595bc2ee7420527156562b2
+    files:
+      - Monday-WorkingHours.pcap_ISCX.csv
+      - Tuesday-WorkingHours.pcap_ISCX.csv
+      - Wednesday-workingHours.pcap_ISCX.csv
+      - Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv
+      - Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv
+      - Friday-WorkingHours-Morning.pcap_ISCX.csv
+      - Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv
+      - Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv
+    label: label
+    # Destination Port is an endpoint identifier.
+    drop: [destination_port]
+
+  ton_iot:
+    repo: codymlewis/TON_IoT_network
+    revision: b953d9388d2db3bc392ea7150476e4f219a2a1cb
+    files: [train_test_network.csv]
+    label: label
+    # type = attack family (label-adjacent); endpoint addresses and ports are identifiers.
+    drop: [type, src_ip, src_port, dst_ip, dst_port]

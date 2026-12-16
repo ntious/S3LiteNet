@@ -1,0 +1,11 @@
+model: compact_mlp
+selected_on: unsw_nb15 validation AUROC
+best_validation_auroc: 0.9250424795168994
+best_trial: 38
+hyperparameters:
+  lr: 0.0031664481253760634
+  batch_size: 128
+  dropout: 0.017167452072565245
+  h1: 12
+  h2: 8
+  weight_decay: 0.0

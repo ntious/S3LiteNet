@@ -1,0 +1,13 @@
+{
+  "n_d": 16,
+  "n_a": 4,
+  "n_steps": 3,
+  "gamma": 1.4756848990257674,
+  "n_independent": 2,
+  "n_shared": 2,
+  "batch_size": 256,
+  "virtual_batch_size": 256,
+  "lambda_sparse": 3.171578881425546e-06,
+  "lr": 0.0016273506071653283,
+  "weight_decay": 0.0
+}
