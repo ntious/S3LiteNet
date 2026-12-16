@@ -15,6 +15,17 @@ pip install -e . --no-deps
 pytest                                                  # unit tests; data tests skip until `prepare`
 ```
 
+**Pinned versions and known advisories.** The lock file is deliberately frozen at the versions that
+produced the published results, and some of those versions (notably `torch==2.6.0`, `pyarrow==19.0.1`
+and `pytest==8.3.5`) have since received security advisories. The affected code paths concern
+untrusted inputs, such as checkpoint files or Arrow/Parquet files from unknown sources. The pipeline
+reads only the repository's own checkpoints (with `torch.load(..., weights_only=True)`) and Parquet
+files that it writes itself from the pinned public datasets. Use the lock file to reproduce the
+paper, ideally in an isolated environment. For any other use, or when handling files you did not
+produce, install current versions within the ranges in `pyproject.toml`
+(`pip install -e ".[dev]"`); results should agree closely, but latency in particular is
+version-dependent. See `SECURITY.md`.
+
 ## Full pipeline
 
 ```bash

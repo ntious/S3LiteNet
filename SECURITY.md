@@ -69,6 +69,15 @@ practical security-boundary violation.
 
 ## Known Limitations
 
+`requirements-lock.txt` pins the exact environment that produced the published results and is not
+updated for security advisories, because changing it would change the reproduced environment.
+Advisories against those pinned versions are acknowledged and dismissed as tolerable risk for this
+use, which is offline reproduction with the repository's own artefacts and the pinned public datasets.
+Do not use the locked environment to load checkpoints, Parquet/Arrow files, or other artefacts from
+untrusted sources; install current releases within the ranges in `pyproject.toml` instead. See
+`docs/REPRODUCIBILITY.md`.
+
+
 Resource exhaustion from intentionally large local experiments is expected.
 It becomes security-relevant when an attacker can trigger it in an exposed or
 shared deployment.
