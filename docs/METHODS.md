@@ -68,7 +68,7 @@ Seeds 13, 21, 42, 87 and 101 are used for every model and dataset.
 - **Calibration:** `calibration()` reports ECE and MCE over 15 equal-width bins, and the calibration slope
   and intercept from a logistic regression of y on logit(p). No recalibration is applied.
 
-## Efficiency (Section 4.7)
+## Efficiency (Section 4.6.1)
 
 - **Static measures:** `efficiency.py` reports trainable parameters and dense linear MACs per record, the
   latter from forward hooks on `nn.Linear` (biases, activations and masks are excluded). It also reports the
@@ -84,7 +84,7 @@ Seeds 13, 21, 42, 87 and 101 are used for every model and dataset.
   - LightGBM `predict` is a separate interface group.
   - The timed logits are checked against the scored probabilities (`timed_vs_scored_max_abs_prob_diff`).
 
-## Degradation (Section 4.8)
+## Degradation (Section 4.7)
 
 `degradation.py` applies three perturbations to the scaled test features:
 
@@ -101,7 +101,7 @@ Seeds 13, 21, 42, 87 and 101 are used for every model and dataset.
 - **Summaries:** the decrease at maximum severity, the minimum observed value, and the normalised area under
   the performance–severity curve.
 
-## Statistics (Section 4.9)
+## Statistics and ablations (Sections 4.8–4.9)
 
 `stats.py` and `report.py`:
 
