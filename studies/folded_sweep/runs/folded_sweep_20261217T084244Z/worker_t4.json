@@ -1,0 +1,29 @@
+{
+  "effective": {
+    "torch_num_threads": 4,
+    "torch_num_interop_threads": 1,
+    "parallel_info": "ATen/Parallel:\n\tat::get_num_threads() : 4\n\tat::get_num_interop_threads() : 1\nOpenMP 2019\n\tomp_get_max_threads() : 4\nIntel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications\n\tmkl_get_max_threads() : 4\nIntel(R) MKL-DNN v3.5.3 (Git Hash 66f0cb9eb66affd2da3bf5f8d897376f04aae6af)\nstd::thread::hardware_concurrency() : 28\nEnvironment variables:\n\tOMP_NUM_THREADS : 4\n\tMKL_NUM_THREADS : 4\nATen parallel backend: OpenMP\n",
+    "environment": {
+      "python": "3.12.13",
+      "platform": "Windows-11-10.0.26300-SP0",
+      "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+      "cpu_count": 28,
+      "torch": "2.6.0+cpu",
+      "numpy": "2.2.6",
+      "scikit_learn": "1.6.1",
+      "pandas": "2.2.3",
+      "lightgbm": "4.6.0",
+      "shap": "0.47.2",
+      "optuna": "4.3.0",
+      "scipy": "1.15.3"
+    }
+  },
+  "index_sequence_sha256": {
+    "16": "5b2e91f7b491a255774dd56a2d21e3881a70f5e223442308b0334a628d91803f",
+    "1": "43354a228888d1f5cdf52b1e32b40dfbbc3a9495ecdd477b85750e40b3c66d74",
+    "128": "c0bd391ee5d6ddde942bf03d78e220791f1bcc5ef4466b92bc00e073ced55512",
+    "32": "44eab9e77c2df43a6fa89c9059d1300ff739452bb77a0cf783d08afc80bf72e2",
+    "8": "e7a426a50ad0146e7cb2c07195451fe447151ff8c35d706017d08b16d20e7706",
+    "64": "f5d5e257548528b499e0e2404adda30fe247a92585b64297176b6911470eefae"
+  }
+}

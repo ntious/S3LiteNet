@@ -19,3 +19,5 @@ venv/
 Thumbs.db
 .vscode/
 .idea/
+# Raw per-call timings of the post-hoc studies stay local (per-round files are committed).
+studies/**/raw_calls_ns_*.npz

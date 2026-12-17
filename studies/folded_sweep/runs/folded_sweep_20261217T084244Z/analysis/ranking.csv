@@ -1,0 +1,25 @@
+threads,batch,order_by_median_latency,folded_faster_than_original_paired,folded_faster_than_compact_paired,original_faster_than_compact_paired
+1,1,Compact MLP < Folded S3LiteNet < S3LiteNet,True,False,False
+1,8,Compact MLP < Folded S3LiteNet < S3LiteNet,True,False,False
+1,16,Compact MLP < Folded S3LiteNet < S3LiteNet,True,False,False
+1,32,Compact MLP < Folded S3LiteNet < S3LiteNet,True,False,False
+1,64,Compact MLP < Folded S3LiteNet < S3LiteNet,True,False,False
+1,128,Compact MLP < Folded S3LiteNet < S3LiteNet,True,False,False
+2,1,Compact MLP < Folded S3LiteNet < S3LiteNet,True,False,False
+2,8,Compact MLP < Folded S3LiteNet < S3LiteNet,True,False,False
+2,16,Compact MLP < Folded S3LiteNet < S3LiteNet,True,False,False
+2,32,Compact MLP < Folded S3LiteNet < S3LiteNet,True,False,False
+2,64,Compact MLP < Folded S3LiteNet < S3LiteNet,True,False,False
+2,128,Compact MLP < Folded S3LiteNet < S3LiteNet,True,False,False
+4,1,Compact MLP < Folded S3LiteNet < S3LiteNet,True,False,False
+4,8,Compact MLP < Folded S3LiteNet < S3LiteNet,True,False,False
+4,16,Compact MLP < Folded S3LiteNet < S3LiteNet,True,False,False
+4,32,Compact MLP < Folded S3LiteNet < S3LiteNet,True,False,False
+4,64,Compact MLP < Folded S3LiteNet < S3LiteNet,True,False,False
+4,128,Compact MLP < Folded S3LiteNet < S3LiteNet,True,False,False
+8,1,Compact MLP < Folded S3LiteNet < S3LiteNet,True,False,False
+8,8,Compact MLP < Folded S3LiteNet < S3LiteNet,True,False,False
+8,16,Compact MLP < Folded S3LiteNet < S3LiteNet,True,False,False
+8,32,Compact MLP < Folded S3LiteNet < S3LiteNet,True,False,False
+8,64,Compact MLP < Folded S3LiteNet < S3LiteNet,True,False,False
+8,128,Compact MLP < Folded S3LiteNet < S3LiteNet,True,False,False

@@ -1,0 +1,37 @@
+{
+ "run_id": "folded_sweep_20261217T084244Z",
+ "log": [
+  {
+   "order": 0,
+   "worker": "t4",
+   "returncode": 0,
+   "wall_s": 138.1160876750946,
+   "system_cpu_utilization": 0.07962878417524878,
+   "stderr_tail": ""
+  },
+  {
+   "order": 1,
+   "worker": "t2",
+   "returncode": 0,
+   "wall_s": 140.18094110488892,
+   "system_cpu_utilization": 0.08490633632940314,
+   "stderr_tail": ""
+  },
+  {
+   "order": 2,
+   "worker": "t1",
+   "returncode": 0,
+   "wall_s": 136.42889308929443,
+   "system_cpu_utilization": 0.11075199751257012,
+   "stderr_tail": ""
+  },
+  {
+   "order": 3,
+   "worker": "t8",
+   "returncode": 0,
+   "wall_s": 127.7428867816925,
+   "system_cpu_utilization": 0.06587608377557928,
+   "stderr_tail": ""
+  }
+ ]
+}
