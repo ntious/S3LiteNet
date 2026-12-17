@@ -1,0 +1,29 @@
+{
+  "run_id": "timing_ablation_20261217T035051257333Z",
+  "log": [
+    {
+      "order": 0,
+      "worker": "ablation_t1",
+      "returncode": 0,
+      "wall_s": 27.500645399093628,
+      "system_cpu_utilization": 0.08227912360143765,
+      "power_start": {
+        "ac_line": 1,
+        "battery_pct": 98,
+        "energy_saver": 0
+      },
+      "power_end": {
+        "ac_line": 1,
+        "battery_pct": 98,
+        "energy_saver": 0
+      },
+      "stdout_tail": "ablation_t1 batch 1 done\n",
+      "stderr_tail": ""
+    }
+  ],
+  "scripts": {
+    "common.py": "1a5d86974487e6f222ebdec68f389a539f4870289c7446c61632ec7fd8c4d822",
+    "timing_driver.py": "82b30dd22d0ed4d5ad7cc3cb5f89b5e08b0f3191993ce45f2f58fa05048d7c9e",
+    "timing_worker.py": "c63e737f585307c88b9a0c1e0ff040d50535c0edc2235aa6957b9bda0001cf81"
+  }
+}

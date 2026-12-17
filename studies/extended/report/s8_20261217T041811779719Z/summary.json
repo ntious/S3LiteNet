@@ -1,0 +1,2909 @@
+{
+  "ranks": [
+    {
+      "dataset": "cic_ids2017",
+      "metric": "auprc",
+      "model": "compact_mlp",
+      "mean_rank": 3.8,
+      "min_rank": 2,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "cic_ids2017",
+      "metric": "auprc",
+      "model": "lightgbm",
+      "mean_rank": 1.0,
+      "min_rank": 1,
+      "max_rank": 1.0,
+      "firsts": 5
+    },
+    {
+      "dataset": "cic_ids2017",
+      "metric": "auprc",
+      "model": "mlp",
+      "mean_rank": 3.8,
+      "min_rank": 2,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "cic_ids2017",
+      "metric": "auprc",
+      "model": "param_matched_mlp",
+      "mean_rank": 4.0,
+      "min_rank": 2,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "cic_ids2017",
+      "metric": "auprc",
+      "model": "s3litenet",
+      "mean_rank": 4.4,
+      "min_rank": 3,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "cic_ids2017",
+      "metric": "auprc",
+      "model": "tabnet",
+      "mean_rank": 4.0,
+      "min_rank": 3,
+      "max_rank": 5.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "cic_ids2017",
+      "metric": "auroc",
+      "model": "compact_mlp",
+      "mean_rank": 3.6,
+      "min_rank": 2,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "cic_ids2017",
+      "metric": "auroc",
+      "model": "lightgbm",
+      "mean_rank": 1.0,
+      "min_rank": 1,
+      "max_rank": 1.0,
+      "firsts": 5
+    },
+    {
+      "dataset": "cic_ids2017",
+      "metric": "auroc",
+      "model": "mlp",
+      "mean_rank": 3.8,
+      "min_rank": 2,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "cic_ids2017",
+      "metric": "auroc",
+      "model": "param_matched_mlp",
+      "mean_rank": 4.0,
+      "min_rank": 2,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "cic_ids2017",
+      "metric": "auroc",
+      "model": "s3litenet",
+      "mean_rank": 4.4,
+      "min_rank": 3,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "cic_ids2017",
+      "metric": "auroc",
+      "model": "tabnet",
+      "mean_rank": 4.2,
+      "min_rank": 3,
+      "max_rank": 5.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "cic_ids2017",
+      "metric": "brier",
+      "model": "compact_mlp",
+      "mean_rank": 3.8,
+      "min_rank": 2,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "cic_ids2017",
+      "metric": "brier",
+      "model": "lightgbm",
+      "mean_rank": 1.0,
+      "min_rank": 1,
+      "max_rank": 1.0,
+      "firsts": 5
+    },
+    {
+      "dataset": "cic_ids2017",
+      "metric": "brier",
+      "model": "mlp",
+      "mean_rank": 4.4,
+      "min_rank": 3,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "cic_ids2017",
+      "metric": "brier",
+      "model": "param_matched_mlp",
+      "mean_rank": 4.0,
+      "min_rank": 2,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "cic_ids2017",
+      "metric": "brier",
+      "model": "s3litenet",
+      "mean_rank": 4.6,
+      "min_rank": 4,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "cic_ids2017",
+      "metric": "brier",
+      "model": "tabnet",
+      "mean_rank": 3.2,
+      "min_rank": 2,
+      "max_rank": 5.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "cic_ids2017",
+      "metric": "f1",
+      "model": "compact_mlp",
+      "mean_rank": 3.8,
+      "min_rank": 2,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "cic_ids2017",
+      "metric": "f1",
+      "model": "lightgbm",
+      "mean_rank": 1.0,
+      "min_rank": 1,
+      "max_rank": 1.0,
+      "firsts": 5
+    },
+    {
+      "dataset": "cic_ids2017",
+      "metric": "f1",
+      "model": "mlp",
+      "mean_rank": 4.0,
+      "min_rank": 2,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "cic_ids2017",
+      "metric": "f1",
+      "model": "param_matched_mlp",
+      "mean_rank": 4.0,
+      "min_rank": 2,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "cic_ids2017",
+      "metric": "f1",
+      "model": "s3litenet",
+      "mean_rank": 4.4,
+      "min_rank": 3,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "cic_ids2017",
+      "metric": "f1",
+      "model": "tabnet",
+      "mean_rank": 3.8,
+      "min_rank": 2,
+      "max_rank": 5.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "nsl_kdd",
+      "metric": "auprc",
+      "model": "compact_mlp",
+      "mean_rank": 4.8,
+      "min_rank": 3,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "nsl_kdd",
+      "metric": "auprc",
+      "model": "lightgbm",
+      "mean_rank": 1.0,
+      "min_rank": 1,
+      "max_rank": 1.0,
+      "firsts": 5
+    },
+    {
+      "dataset": "nsl_kdd",
+      "metric": "auprc",
+      "model": "mlp",
+      "mean_rank": 2.0,
+      "min_rank": 2,
+      "max_rank": 2.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "nsl_kdd",
+      "metric": "auprc",
+      "model": "param_matched_mlp",
+      "mean_rank": 4.2,
+      "min_rank": 4,
+      "max_rank": 5.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "nsl_kdd",
+      "metric": "auprc",
+      "model": "s3litenet",
+      "mean_rank": 5.6,
+      "min_rank": 4,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "nsl_kdd",
+      "metric": "auprc",
+      "model": "tabnet",
+      "mean_rank": 3.4,
+      "min_rank": 3,
+      "max_rank": 5.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "nsl_kdd",
+      "metric": "auroc",
+      "model": "compact_mlp",
+      "mean_rank": 4.8,
+      "min_rank": 3,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "nsl_kdd",
+      "metric": "auroc",
+      "model": "lightgbm",
+      "mean_rank": 1.0,
+      "min_rank": 1,
+      "max_rank": 1.0,
+      "firsts": 5
+    },
+    {
+      "dataset": "nsl_kdd",
+      "metric": "auroc",
+      "model": "mlp",
+      "mean_rank": 2.0,
+      "min_rank": 2,
+      "max_rank": 2.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "nsl_kdd",
+      "metric": "auroc",
+      "model": "param_matched_mlp",
+      "mean_rank": 4.2,
+      "min_rank": 4,
+      "max_rank": 5.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "nsl_kdd",
+      "metric": "auroc",
+      "model": "s3litenet",
+      "mean_rank": 5.6,
+      "min_rank": 4,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "nsl_kdd",
+      "metric": "auroc",
+      "model": "tabnet",
+      "mean_rank": 3.4,
+      "min_rank": 3,
+      "max_rank": 5.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "nsl_kdd",
+      "metric": "brier",
+      "model": "compact_mlp",
+      "mean_rank": 4.8,
+      "min_rank": 3,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "nsl_kdd",
+      "metric": "brier",
+      "model": "lightgbm",
+      "mean_rank": 1.0,
+      "min_rank": 1,
+      "max_rank": 1.0,
+      "firsts": 5
+    },
+    {
+      "dataset": "nsl_kdd",
+      "metric": "brier",
+      "model": "mlp",
+      "mean_rank": 2.0,
+      "min_rank": 2,
+      "max_rank": 2.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "nsl_kdd",
+      "metric": "brier",
+      "model": "param_matched_mlp",
+      "mean_rank": 4.2,
+      "min_rank": 4,
+      "max_rank": 5.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "nsl_kdd",
+      "metric": "brier",
+      "model": "s3litenet",
+      "mean_rank": 5.4,
+      "min_rank": 3,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "nsl_kdd",
+      "metric": "brier",
+      "model": "tabnet",
+      "mean_rank": 3.6,
+      "min_rank": 3,
+      "max_rank": 5.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "nsl_kdd",
+      "metric": "f1",
+      "model": "compact_mlp",
+      "mean_rank": 4.4,
+      "min_rank": 3,
+      "max_rank": 5.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "nsl_kdd",
+      "metric": "f1",
+      "model": "lightgbm",
+      "mean_rank": 1.0,
+      "min_rank": 1,
+      "max_rank": 1.0,
+      "firsts": 5
+    },
+    {
+      "dataset": "nsl_kdd",
+      "metric": "f1",
+      "model": "mlp",
+      "mean_rank": 2.0,
+      "min_rank": 2,
+      "max_rank": 2.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "nsl_kdd",
+      "metric": "f1",
+      "model": "param_matched_mlp",
+      "mean_rank": 4.2,
+      "min_rank": 4,
+      "max_rank": 5.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "nsl_kdd",
+      "metric": "f1",
+      "model": "s3litenet",
+      "mean_rank": 5.4,
+      "min_rank": 3,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "nsl_kdd",
+      "metric": "f1",
+      "model": "tabnet",
+      "mean_rank": 4.0,
+      "min_rank": 3,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "ton_iot",
+      "metric": "auprc",
+      "model": "compact_mlp",
+      "mean_rank": 4.2,
+      "min_rank": 2,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "ton_iot",
+      "metric": "auprc",
+      "model": "lightgbm",
+      "mean_rank": 1.0,
+      "min_rank": 1,
+      "max_rank": 1.0,
+      "firsts": 5
+    },
+    {
+      "dataset": "ton_iot",
+      "metric": "auprc",
+      "model": "mlp",
+      "mean_rank": 3.4,
+      "min_rank": 2,
+      "max_rank": 5.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "ton_iot",
+      "metric": "auprc",
+      "model": "param_matched_mlp",
+      "mean_rank": 4.0,
+      "min_rank": 3,
+      "max_rank": 5.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "ton_iot",
+      "metric": "auprc",
+      "model": "s3litenet",
+      "mean_rank": 3.8,
+      "min_rank": 2,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "ton_iot",
+      "metric": "auprc",
+      "model": "tabnet",
+      "mean_rank": 4.6,
+      "min_rank": 2,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "ton_iot",
+      "metric": "auroc",
+      "model": "compact_mlp",
+      "mean_rank": 3.8,
+      "min_rank": 2,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "ton_iot",
+      "metric": "auroc",
+      "model": "lightgbm",
+      "mean_rank": 1.0,
+      "min_rank": 1,
+      "max_rank": 1.0,
+      "firsts": 5
+    },
+    {
+      "dataset": "ton_iot",
+      "metric": "auroc",
+      "model": "mlp",
+      "mean_rank": 3.8,
+      "min_rank": 3,
+      "max_rank": 5.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "ton_iot",
+      "metric": "auroc",
+      "model": "param_matched_mlp",
+      "mean_rank": 4.2,
+      "min_rank": 2,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "ton_iot",
+      "metric": "auroc",
+      "model": "s3litenet",
+      "mean_rank": 3.8,
+      "min_rank": 2,
+      "max_rank": 5.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "ton_iot",
+      "metric": "auroc",
+      "model": "tabnet",
+      "mean_rank": 4.4,
+      "min_rank": 2,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "ton_iot",
+      "metric": "brier",
+      "model": "compact_mlp",
+      "mean_rank": 3.4,
+      "min_rank": 3,
+      "max_rank": 5.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "ton_iot",
+      "metric": "brier",
+      "model": "lightgbm",
+      "mean_rank": 1.0,
+      "min_rank": 1,
+      "max_rank": 1.0,
+      "firsts": 5
+    },
+    {
+      "dataset": "ton_iot",
+      "metric": "brier",
+      "model": "mlp",
+      "mean_rank": 2.0,
+      "min_rank": 2,
+      "max_rank": 2.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "ton_iot",
+      "metric": "brier",
+      "model": "param_matched_mlp",
+      "mean_rank": 4.2,
+      "min_rank": 3,
+      "max_rank": 5.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "ton_iot",
+      "metric": "brier",
+      "model": "s3litenet",
+      "mean_rank": 5.2,
+      "min_rank": 4,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "ton_iot",
+      "metric": "brier",
+      "model": "tabnet",
+      "mean_rank": 5.2,
+      "min_rank": 4,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "ton_iot",
+      "metric": "f1",
+      "model": "compact_mlp",
+      "mean_rank": 3.7,
+      "min_rank": 2,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "ton_iot",
+      "metric": "f1",
+      "model": "lightgbm",
+      "mean_rank": 1.0,
+      "min_rank": 1,
+      "max_rank": 1.0,
+      "firsts": 5
+    },
+    {
+      "dataset": "ton_iot",
+      "metric": "f1",
+      "model": "mlp",
+      "mean_rank": 3.5,
+      "min_rank": 2,
+      "max_rank": 5.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "ton_iot",
+      "metric": "f1",
+      "model": "param_matched_mlp",
+      "mean_rank": 3.5,
+      "min_rank": 2,
+      "max_rank": 5.5,
+      "firsts": 0
+    },
+    {
+      "dataset": "ton_iot",
+      "metric": "f1",
+      "model": "s3litenet",
+      "mean_rank": 5.1,
+      "min_rank": 3,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "ton_iot",
+      "metric": "f1",
+      "model": "tabnet",
+      "mean_rank": 4.2,
+      "min_rank": 2,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "unsw_nb15",
+      "metric": "auprc",
+      "model": "compact_mlp",
+      "mean_rank": 3.8,
+      "min_rank": 3,
+      "max_rank": 5.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "unsw_nb15",
+      "metric": "auprc",
+      "model": "lightgbm",
+      "mean_rank": 1.0,
+      "min_rank": 1,
+      "max_rank": 1.0,
+      "firsts": 5
+    },
+    {
+      "dataset": "unsw_nb15",
+      "metric": "auprc",
+      "model": "mlp",
+      "mean_rank": 2.0,
+      "min_rank": 2,
+      "max_rank": 2.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "unsw_nb15",
+      "metric": "auprc",
+      "model": "param_matched_mlp",
+      "mean_rank": 3.4,
+      "min_rank": 3,
+      "max_rank": 4.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "unsw_nb15",
+      "metric": "auprc",
+      "model": "s3litenet",
+      "mean_rank": 5.6,
+      "min_rank": 5,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "unsw_nb15",
+      "metric": "auprc",
+      "model": "tabnet",
+      "mean_rank": 5.2,
+      "min_rank": 4,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "unsw_nb15",
+      "metric": "auroc",
+      "model": "compact_mlp",
+      "mean_rank": 3.8,
+      "min_rank": 3,
+      "max_rank": 4.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "unsw_nb15",
+      "metric": "auroc",
+      "model": "lightgbm",
+      "mean_rank": 1.0,
+      "min_rank": 1,
+      "max_rank": 1.0,
+      "firsts": 5
+    },
+    {
+      "dataset": "unsw_nb15",
+      "metric": "auroc",
+      "model": "mlp",
+      "mean_rank": 2.0,
+      "min_rank": 2,
+      "max_rank": 2.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "unsw_nb15",
+      "metric": "auroc",
+      "model": "param_matched_mlp",
+      "mean_rank": 3.2,
+      "min_rank": 3,
+      "max_rank": 4.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "unsw_nb15",
+      "metric": "auroc",
+      "model": "s3litenet",
+      "mean_rank": 5.6,
+      "min_rank": 5,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "unsw_nb15",
+      "metric": "auroc",
+      "model": "tabnet",
+      "mean_rank": 5.4,
+      "min_rank": 5,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "unsw_nb15",
+      "metric": "brier",
+      "model": "compact_mlp",
+      "mean_rank": 3.4,
+      "min_rank": 3,
+      "max_rank": 4.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "unsw_nb15",
+      "metric": "brier",
+      "model": "lightgbm",
+      "mean_rank": 1.0,
+      "min_rank": 1,
+      "max_rank": 1.0,
+      "firsts": 5
+    },
+    {
+      "dataset": "unsw_nb15",
+      "metric": "brier",
+      "model": "mlp",
+      "mean_rank": 2.0,
+      "min_rank": 2,
+      "max_rank": 2.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "unsw_nb15",
+      "metric": "brier",
+      "model": "param_matched_mlp",
+      "mean_rank": 3.8,
+      "min_rank": 3,
+      "max_rank": 5.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "unsw_nb15",
+      "metric": "brier",
+      "model": "s3litenet",
+      "mean_rank": 5.2,
+      "min_rank": 4,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "unsw_nb15",
+      "metric": "brier",
+      "model": "tabnet",
+      "mean_rank": 5.6,
+      "min_rank": 5,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "unsw_nb15",
+      "metric": "f1",
+      "model": "compact_mlp",
+      "mean_rank": 4.0,
+      "min_rank": 3,
+      "max_rank": 5.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "unsw_nb15",
+      "metric": "f1",
+      "model": "lightgbm",
+      "mean_rank": 1.0,
+      "min_rank": 1,
+      "max_rank": 1.0,
+      "firsts": 5
+    },
+    {
+      "dataset": "unsw_nb15",
+      "metric": "f1",
+      "model": "mlp",
+      "mean_rank": 2.0,
+      "min_rank": 2,
+      "max_rank": 2.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "unsw_nb15",
+      "metric": "f1",
+      "model": "param_matched_mlp",
+      "mean_rank": 3.2,
+      "min_rank": 3,
+      "max_rank": 4.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "unsw_nb15",
+      "metric": "f1",
+      "model": "s3litenet",
+      "mean_rank": 5.6,
+      "min_rank": 5,
+      "max_rank": 6.0,
+      "firsts": 0
+    },
+    {
+      "dataset": "unsw_nb15",
+      "metric": "f1",
+      "model": "tabnet",
+      "mean_rank": 5.2,
+      "min_rank": 4,
+      "max_rank": 6.0,
+      "firsts": 0
+    }
+  ],
+  "inv1": {
+    "n_tests": {
+      "baseline": 80,
+      "ablation": 32,
+      "follow_on": 16
+    },
+    "baseline_ci_excludes_zero": 38,
+    "baseline_sign_stable": 62,
+    "min_t_holm": 5.24641439108338e-07,
+    "min_w_holm": 0.25,
+    "min_t_raw": 2.62320719554169e-08,
+    "count_t_holm_lt05": 45,
+    "count_w_holm_lt05": 0,
+    "count_t_raw_lt05": 58,
+    "count_w_raw_lt05": 0,
+    "methods": {
+      "ttest_rel;wilcoxon_exact": 127,
+      "ttest_rel;wilcoxon_scipy_default_zero_wilcox_nonzero4": 1
+    },
+    "ties_total": 0,
+    "zero_diffs": 1,
+    "dz_undefined": 0
+  },
+  "sparse_cells": 0,
+  "empty_cells": 0,
+  "single_class_cells": 0,
+  "inv4": {
+    "compact_mlp": {
+      "n": 50,
+      "median_diff": 25.450000000000003,
+      "q1_diff": 23.999999999999996,
+      "q3_diff": 27.275,
+      "median_ratio": 2.0327309236947793,
+      "q1_ratio": 1.9381249999999999,
+      "q3_ratio": 2.1063407970145276,
+      "min_ratio": 1.8588709677419355,
+      "max_ratio": 6.407172995780592,
+      "n_positive": 50,
+      "n_ties": 0,
+      "n_negative": 0,
+      "per_seed_median_ratio": {
+        "13": 2.0540723981900455,
+        "21": 1.9565860215053763,
+        "42": 2.091354840829199,
+        "87": 2.0370566234403262,
+        "101": 2.0122950819672134
+      },
+      "per_seed_median_diff": {
+        "13": 26.175000000000004,
+        "21": 24.049999999999997,
+        "42": 26.424999999999997,
+        "87": 26.549999999999997,
+        "101": 25.0
+      }
+    },
+    "param_matched_mlp": {
+      "n": 50,
+      "median_diff": 25.800000000000004,
+      "q1_diff": 24.3,
+      "q3_diff": 27.65,
+      "median_ratio": 2.040486493574613,
+      "q1_ratio": 1.9528316028078385,
+      "q3_ratio": 2.1247234513274336,
+      "min_ratio": 1.7595419847328246,
+      "max_ratio": 5.931640625000001,
+      "n_positive": 50,
+      "n_ties": 0,
+      "n_negative": 0,
+      "per_seed_median_ratio": {
+        "13": 2.058786741713571,
+        "21": 2.0041556945358785,
+        "42": 2.000090843023256,
+        "87": 2.091779954684793,
+        "101": 2.0085969518442623
+      },
+      "per_seed_median_diff": {
+        "13": 25.3,
+        "21": 24.75,
+        "42": 25.699999999999996,
+        "87": 27.625,
+        "101": 25.400000000000002
+      }
+    },
+    "mlp": {
+      "n": 50,
+      "median_diff": 25.875,
+      "q1_diff": 24.174999999999997,
+      "q3_diff": 27.375,
+      "median_ratio": 2.057296875,
+      "q1_ratio": 1.9694984766815093,
+      "q3_ratio": 2.1632456306990884,
+      "min_ratio": 1.72859450726979,
+      "max_ratio": 6.322314049586777,
+      "n_positive": 50,
+      "n_ties": 0,
+      "n_negative": 0,
+      "per_seed_median_ratio": {
+        "13": 2.036661016949153,
+        "21": 2.0081053948191303,
+        "42": 2.016372093023256,
+        "87": 2.1422776635393905,
+        "101": 2.075907044491525
+      },
+      "per_seed_median_diff": {
+        "13": 25.725,
+        "21": 24.849999999999998,
+        "42": 25.799999999999997,
+        "87": 27.75,
+        "101": 25.875
+      }
+    },
+    "s3litenet_no_ssa": {
+      "n": 50,
+      "median_diff": 17.05,
+      "q1_diff": 15.725000000000001,
+      "q3_diff": 18.487500000000004,
+      "median_ratio": 1.5130334421799345,
+      "q1_ratio": 1.4556221781036858,
+      "q3_ratio": 1.5465447269037824,
+      "min_ratio": 1.3674698795180722,
+      "max_ratio": 4.388728323699422,
+      "n_positive": 50,
+      "n_ties": 0,
+      "n_negative": 0,
+      "per_seed_median_ratio": {
+        "13": 1.5294952537422417,
+        "21": 1.5364182692307693,
+        "42": 1.476297534993187,
+        "87": 1.5202409760032265,
+        "101": 1.4631944570074353
+      },
+      "per_seed_median_diff": {
+        "13": 17.125,
+        "21": 17.0,
+        "42": 16.375000000000004,
+        "87": 17.549999999999997,
+        "101": 15.850000000000001
+      }
+    },
+    "s3litenet_no_asb": {
+      "n": 50,
+      "median_diff": 23.5,
+      "q1_diff": 22.5375,
+      "q3_diff": 24.500000000000004,
+      "median_ratio": 1.8816776656031933,
+      "q1_ratio": 1.8160562566479759,
+      "q3_ratio": 1.9424050902281238,
+      "min_ratio": 0.6185696361355081,
+      "max_ratio": 5.8180076628352495,
+      "n_positive": 49,
+      "n_ties": 0,
+      "n_negative": 1,
+      "per_seed_median_ratio": {
+        "13": 1.9250361480624638,
+        "21": 1.8783488758765272,
+        "42": 1.8461686167080569,
+        "87": 1.9100050814367093,
+        "101": 1.892052035997505
+      },
+      "per_seed_median_diff": {
+        "13": 23.700000000000003,
+        "21": 23.1,
+        "42": 23.1,
+        "87": 24.799999999999997,
+        "101": 23.85
+      }
+    }
+  },
+  "ablation_rounds": {
+    "compact_mlp": {
+      "mean": 25.209,
+      "sd": 2.331651993846459,
+      "median": 24.924999999999997,
+      "min": 22.2,
+      "max": 38.85,
+      "p95_mean": 45.740199999999994,
+      "p95_sd": 22.95707525014492
+    },
+    "mlp": {
+      "mean": 24.793000000000003,
+      "sd": 1.4208006509696998,
+      "median": 24.8,
+      "min": 22.3,
+      "max": 30.95,
+      "p95_mean": 38.867899999999985,
+      "p95_sd": 19.05066971049489
+    },
+    "param_matched_mlp": {
+      "mean": 25.935,
+      "sd": 8.139524694040672,
+      "median": 25.0,
+      "min": 22.1,
+      "max": 81.59999999999998,
+      "p95_mean": 45.65609999999999,
+      "p95_sd": 23.591533704717367
+    },
+    "s3litenet": {
+      "mean": 55.501999999999995,
+      "sd": 21.16577657349675,
+      "median": 50.650000000000006,
+      "min": 45.4,
+      "max": 153.0,
+      "p95_mean": 94.88209999999998,
+      "p95_sd": 45.99539403615123
+    },
+    "s3litenet_no_asb": {
+      "mean": 28.301,
+      "sd": 7.8579641778521845,
+      "median": 26.7,
+      "min": 24.5,
+      "max": 79.7,
+      "p95_mean": 44.78819999999999,
+      "p95_sd": 20.590367193998105
+    },
+    "s3litenet_no_ssa": {
+      "mean": 33.674,
+      "sd": 1.4994978751405503,
+      "median": 33.55,
+      "min": 30.5,
+      "max": 37.4,
+      "p95_mean": 61.867599999999996,
+      "p95_sd": 30.269151742057023
+    }
+  },
+  "historical_rounds": {
+    "compact_mlp": {
+      "mean": 25.131999999999998,
+      "sd": 0.9156663682582116,
+      "median": 25.1,
+      "min": 23.7,
+      "max": 27.6,
+      "p95_mean": 30.475199999999994
+    },
+    "mlp": {
+      "mean": 25.47,
+      "sd": 1.7674494479391496,
+      "median": 25.0,
+      "min": 23.2,
+      "max": 35.099999999999994,
+      "p95_mean": 32.120899999999985
+    },
+    "param_matched_mlp": {
+      "mean": 25.363000000000003,
+      "sd": 1.045095933493229,
+      "median": 25.3,
+      "min": 23.75,
+      "max": 28.3,
+      "p95_mean": 31.656099999999995
+    },
+    "s3litenet": {
+      "mean": 49.901,
+      "sd": 2.159589199409019,
+      "median": 49.75,
+      "min": 47.1,
+      "max": 58.4,
+      "p95_mean": 60.01099999999999
+    },
+    "tabnet": {
+      "mean": 935.7769999999999,
+      "sd": 34.10038333915838,
+      "median": 936.075,
+      "min": 895.75,
+      "max": 1126.85,
+      "p95_mean": 1413.9593999999997
+    }
+  },
+  "context_review_pct": {
+    "s3litenet": 11.2242239634476,
+    "compact_mlp": 0.3063823014483491,
+    "param_matched_mlp": 2.2552537160430264,
+    "mlp": -2.6580290537887574
+  },
+  "order_hist": [
+    "compact_mlp",
+    "param_matched_mlp",
+    "mlp",
+    "s3litenet"
+  ],
+  "order_new": [
+    "mlp",
+    "compact_mlp",
+    "param_matched_mlp",
+    "s3litenet"
+  ],
+  "s3_slow_rounds": [
+    {
+      "seed": 21,
+      "round": 0,
+      "block": 6,
+      "position": 4,
+      "p50_us": 153.0,
+      "p95_us": 188.615,
+      "cpu_migrations": 34,
+      "distinct_cpus": 13
+    },
+    {
+      "seed": 101,
+      "round": 5,
+      "block": 26,
+      "position": 0,
+      "p50_us": 151.85000000000002,
+      "p95_us": 168.13999999999996,
+      "cpu_migrations": 36,
+      "distinct_cpus": 12
+    },
+    {
+      "seed": 42,
+      "round": 0,
+      "block": 7,
+      "position": 1,
+      "p50_us": 97.2,
+      "p95_us": 180.505,
+      "cpu_migrations": 24,
+      "distinct_cpus": 14
+    },
+    {
+      "seed": 87,
+      "round": 1,
+      "block": 3,
+      "position": 0,
+      "p50_us": 57.1,
+      "p95_us": 60.50999999999999,
+      "cpu_migrations": 0,
+      "distinct_cpus": 1
+    },
+    {
+      "seed": 13,
+      "round": 0,
+      "block": 4,
+      "position": 4,
+      "p50_us": 54.5,
+      "p95_us": 155.71999999999997,
+      "cpu_migrations": 24,
+      "distinct_cpus": 10
+    },
+    {
+      "seed": 87,
+      "round": 0,
+      "block": 0,
+      "position": 1,
+      "p50_us": 54.5,
+      "p95_us": 152.7,
+      "cpu_migrations": 5,
+      "distinct_cpus": 5
+    }
+  ],
+  "ablation_block_corr_s3_vs_mlp": 0.059367507347489024,
+  "ablation_wall": [
+    {
+      "order": 0,
+      "worker": "ablation_t1",
+      "returncode": 0,
+      "wall_s": 27.500645399093628,
+      "system_cpu_utilization": 0.08227912360143765,
+      "power_start": {
+        "ac_line": 1,
+        "battery_pct": 98,
+        "energy_saver": 0
+      },
+      "power_end": {
+        "ac_line": 1,
+        "battery_pct": 98,
+        "energy_saver": 0
+      },
+      "stdout_tail": "ablation_t1 batch 1 done\n",
+      "stderr_tail": ""
+    }
+  ],
+  "sweep_log": [
+    {
+      "order": 0,
+      "worker": "sweep_t4",
+      "returncode": 0,
+      "wall_s": 114.56052136421204,
+      "system_cpu_utilization": 0.06653576492255521,
+      "power_start": {
+        "ac_line": 1,
+        "battery_pct": 98,
+        "energy_saver": 0
+      },
+      "power_end": {
+        "ac_line": 1,
+        "battery_pct": 98,
+        "energy_saver": 0
+      }
+    },
+    {
+      "order": 1,
+      "worker": "sweep_t1",
+      "returncode": 0,
+      "wall_s": 123.56549429893494,
+      "system_cpu_utilization": 0.10732251393065828,
+      "power_start": {
+        "ac_line": 1,
+        "battery_pct": 98,
+        "energy_saver": 0
+      },
+      "power_end": {
+        "ac_line": 1,
+        "battery_pct": 98,
+        "energy_saver": 0
+      }
+    },
+    {
+      "order": 2,
+      "worker": "sweep_t2",
+      "returncode": 0,
+      "wall_s": 109.42122459411621,
+      "system_cpu_utilization": 0.0914603670042943,
+      "power_start": {
+        "ac_line": 1,
+        "battery_pct": 98,
+        "energy_saver": 0
+      },
+      "power_end": {
+        "ac_line": 1,
+        "battery_pct": 98,
+        "energy_saver": 0
+      }
+    },
+    {
+      "order": 3,
+      "worker": "sweep_t8",
+      "returncode": 0,
+      "wall_s": 108.27294778823853,
+      "system_cpu_utilization": 0.09018091850935518,
+      "power_start": {
+        "ac_line": 1,
+        "battery_pct": 98,
+        "energy_saver": 0
+      },
+      "power_end": {
+        "ac_line": 1,
+        "battery_pct": 98,
+        "energy_saver": 0
+      }
+    }
+  ],
+  "sweep_reversals": [
+    {
+      "threads": 1,
+      "batch": 128,
+      "comparator": "mlp",
+      "median_ratio": 0.7934907229725415,
+      "q1": 0.7002039446509707,
+      "q3": 0.8366065572937056,
+      "min": 0.5892149088025376,
+      "max": 1.3809963099630993,
+      "n_s3_slower": 10,
+      "n": 50
+    },
+    {
+      "threads": 2,
+      "batch": 128,
+      "comparator": "mlp",
+      "median_ratio": 0.736921197612234,
+      "q1": 0.7021641115400383,
+      "q3": 0.7671186224274452,
+      "min": 0.5831973898858075,
+      "max": 0.966101694915254,
+      "n_s3_slower": 0,
+      "n": 50
+    },
+    {
+      "threads": 4,
+      "batch": 64,
+      "comparator": "mlp",
+      "median_ratio": 0.8684465930524272,
+      "q1": 0.6967746575096185,
+      "q3": 0.9142221504821919,
+      "min": 0.25552931071505264,
+      "max": 2.2896642527978934,
+      "n_s3_slower": 3,
+      "n": 50
+    },
+    {
+      "threads": 4,
+      "batch": 128,
+      "comparator": "mlp",
+      "median_ratio": 0.7108074235694433,
+      "q1": 0.6895817805649078,
+      "q3": 0.7389080792198588,
+      "min": 0.2772317772317773,
+      "max": 0.9177939646201874,
+      "n_s3_slower": 0,
+      "n": 50
+    },
+    {
+      "threads": 8,
+      "batch": 128,
+      "comparator": "mlp",
+      "median_ratio": 0.8385910089456399,
+      "q1": 0.5922750399482388,
+      "q3": 0.9451397942923365,
+      "min": 0.48101265822784817,
+      "max": 1.0339943342776206,
+      "n_s3_slower": 5,
+      "n": 50
+    }
+  ],
+  "sweep_any_block_s3_faster": 312,
+  "sweep_ratio_range": [
+    0.7108074235694433,
+    2.5315980092638224
+  ],
+  "sweep_s3_rank_counts": {
+    "4.0": 19,
+    "3.0": 5
+  },
+  "sweep_mlp_order_by_condition": {
+    "t1_b1": [
+      "param_matched_mlp",
+      "compact_mlp",
+      "mlp",
+      "s3litenet"
+    ],
+    "t1_b8": [
+      "compact_mlp",
+      "param_matched_mlp",
+      "mlp",
+      "s3litenet"
+    ],
+    "t1_b16": [
+      "compact_mlp",
+      "param_matched_mlp",
+      "mlp",
+      "s3litenet"
+    ],
+    "t1_b32": [
+      "compact_mlp",
+      "param_matched_mlp",
+      "mlp",
+      "s3litenet"
+    ],
+    "t1_b64": [
+      "compact_mlp",
+      "param_matched_mlp",
+      "mlp",
+      "s3litenet"
+    ],
+    "t1_b128": [
+      "param_matched_mlp",
+      "compact_mlp",
+      "s3litenet",
+      "mlp"
+    ],
+    "t2_b1": [
+      "mlp",
+      "param_matched_mlp",
+      "compact_mlp",
+      "s3litenet"
+    ],
+    "t2_b8": [
+      "compact_mlp",
+      "param_matched_mlp",
+      "mlp",
+      "s3litenet"
+    ],
+    "t2_b16": [
+      "param_matched_mlp",
+      "compact_mlp",
+      "mlp",
+      "s3litenet"
+    ],
+    "t2_b32": [
+      "param_matched_mlp",
+      "compact_mlp",
+      "mlp",
+      "s3litenet"
+    ],
+    "t2_b64": [
+      "param_matched_mlp",
+      "compact_mlp",
+      "mlp",
+      "s3litenet"
+    ],
+    "t2_b128": [
+      "param_matched_mlp",
+      "compact_mlp",
+      "s3litenet",
+      "mlp"
+    ],
+    "t4_b1": [
+      "param_matched_mlp",
+      "compact_mlp",
+      "mlp",
+      "s3litenet"
+    ],
+    "t4_b8": [
+      "compact_mlp",
+      "param_matched_mlp",
+      "mlp",
+      "s3litenet"
+    ],
+    "t4_b16": [
+      "param_matched_mlp",
+      "compact_mlp",
+      "mlp",
+      "s3litenet"
+    ],
+    "t4_b32": [
+      "compact_mlp",
+      "param_matched_mlp",
+      "mlp",
+      "s3litenet"
+    ],
+    "t4_b64": [
+      "param_matched_mlp",
+      "compact_mlp",
+      "s3litenet",
+      "mlp"
+    ],
+    "t4_b128": [
+      "param_matched_mlp",
+      "compact_mlp",
+      "s3litenet",
+      "mlp"
+    ],
+    "t8_b1": [
+      "mlp",
+      "compact_mlp",
+      "param_matched_mlp",
+      "s3litenet"
+    ],
+    "t8_b8": [
+      "param_matched_mlp",
+      "compact_mlp",
+      "mlp",
+      "s3litenet"
+    ],
+    "t8_b16": [
+      "compact_mlp",
+      "param_matched_mlp",
+      "mlp",
+      "s3litenet"
+    ],
+    "t8_b32": [
+      "compact_mlp",
+      "param_matched_mlp",
+      "mlp",
+      "s3litenet"
+    ],
+    "t8_b64": [
+      "compact_mlp",
+      "param_matched_mlp",
+      "mlp",
+      "s3litenet"
+    ],
+    "t8_b128": [
+      "param_matched_mlp",
+      "compact_mlp",
+      "s3litenet",
+      "mlp"
+    ]
+  },
+  "profile_unclassified": [
+    "aten::dropout",
+    "aten::resolve_conj"
+  ],
+  "profile_summary": [
+    {
+      "model": "compact_mlp",
+      "view": "operator",
+      "category": "ReLU",
+      "med_share": 2.611572668690439,
+      "q1": 2.5658488101091086,
+      "q3": 2.6281710782235583,
+      "med_us": 2.848000000000083,
+      "q1_us": 2.7529999999999206,
+      "q3_us": 3.0989999999999363
+    },
+    {
+      "model": "compact_mlp",
+      "view": "operator",
+      "category": "addition",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "compact_mlp",
+      "view": "operator",
+      "category": "copy_layout",
+      "med_share": 9.456115884655183,
+      "q1": 9.290686400433597,
+      "q3": 9.555610673250204,
+      "med_us": 10.437000000000468,
+      "q1_us": 9.961500000000235,
+      "q3_us": 11.321999999999912
+    },
+    {
+      "model": "compact_mlp",
+      "view": "operator",
+      "category": "instrumentation",
+      "med_share": 77.85675180759294,
+      "q1": 77.66540169938025,
+      "q3": 78.02809481955791,
+      "med_us": 86.44500000000019,
+      "q1_us": 83.0195000000001,
+      "q3_us": 91.04350000000014
+    },
+    {
+      "model": "compact_mlp",
+      "view": "operator",
+      "category": "linear_algebra",
+      "med_share": 9.746562415745528,
+      "q1": 9.517384050620723,
+      "q3": 9.918277053643857,
+      "med_us": 11.290999999999634,
+      "q1_us": 10.24799999999992,
+      "q3_us": 11.608499999999996
+    },
+    {
+      "model": "compact_mlp",
+      "view": "operator",
+      "category": "multiplication",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "compact_mlp",
+      "view": "operator",
+      "category": "other",
+      "med_share": 0.3671218445478981,
+      "q1": 0.352785911617604,
+      "q3": 0.37726808055614286,
+      "med_us": 0.4149999999998888,
+      "q1_us": 0.3815000000000076,
+      "q3_us": 0.44200000000007517
+    },
+    {
+      "model": "compact_mlp",
+      "view": "operator",
+      "category": "sigmoid",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "compact_mlp",
+      "view": "semantic",
+      "category": "ReLU",
+      "med_share": 2.6115726686904384,
+      "q1": 2.5658488101091086,
+      "q3": 2.6281710782235583,
+      "med_us": 2.848000000000083,
+      "q1_us": 2.7529999999999206,
+      "q3_us": 3.0989999999999363
+    },
+    {
+      "model": "compact_mlp",
+      "view": "semantic",
+      "category": "SSA",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "compact_mlp",
+      "view": "semantic",
+      "category": "affine",
+      "med_share": 18.67814464518321,
+      "q1": 18.475420425279133,
+      "q3": 18.92523166057819,
+      "med_us": 21.000999999999863,
+      "q1_us": 19.801000000000002,
+      "q3_us": 22.426499999999994
+    },
+    {
+      "model": "compact_mlp",
+      "view": "semantic",
+      "category": "ambiguous",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "compact_mlp",
+      "view": "semantic",
+      "category": "instrumentation",
+      "med_share": 77.85675180759294,
+      "q1": 77.66540169938027,
+      "q3": 78.02809481955791,
+      "med_us": 86.44500000000019,
+      "q1_us": 83.0195000000001,
+      "q3_us": 91.04350000000014
+    },
+    {
+      "model": "compact_mlp",
+      "view": "semantic",
+      "category": "mask",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "compact_mlp",
+      "view": "semantic",
+      "category": "other",
+      "med_share": 0.8425813476276944,
+      "q1": 0.8283993502068064,
+      "q3": 0.8567259019978977,
+      "med_us": 0.9409999999999552,
+      "q1_us": 0.9029999999999885,
+      "q3_us": 0.9679999999999951
+    },
+    {
+      "model": "mlp",
+      "view": "operator",
+      "category": "ReLU",
+      "med_share": 2.5311009930806208,
+      "q1": 2.470708502735098,
+      "q3": 2.5802412897015987,
+      "med_us": 2.8239999999999115,
+      "q1_us": 2.746999999999993,
+      "q3_us": 2.884500000000064
+    },
+    {
+      "model": "mlp",
+      "view": "operator",
+      "category": "addition",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "mlp",
+      "view": "operator",
+      "category": "copy_layout",
+      "med_share": 9.365567542347984,
+      "q1": 9.052765763346883,
+      "q3": 9.565007719921736,
+      "med_us": 10.469999999999793,
+      "q1_us": 10.143999999999917,
+      "q3_us": 10.72499999999997
+    },
+    {
+      "model": "mlp",
+      "view": "operator",
+      "category": "instrumentation",
+      "med_share": 77.75803171218146,
+      "q1": 77.10118417240324,
+      "q3": 78.15745678239033,
+      "med_us": 87.24900000000012,
+      "q1_us": 84.7244999999999,
+      "q3_us": 90.24150000000009
+    },
+    {
+      "model": "mlp",
+      "view": "operator",
+      "category": "linear_algebra",
+      "med_share": 9.967448647435072,
+      "q1": 9.708959631784275,
+      "q3": 10.192062032365321,
+      "med_us": 11.164000000000282,
+      "q1_us": 10.779500000000017,
+      "q3_us": 11.59349999999991
+    },
+    {
+      "model": "mlp",
+      "view": "operator",
+      "category": "multiplication",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "mlp",
+      "view": "operator",
+      "category": "other",
+      "med_share": 0.3497704349081369,
+      "q1": 0.3441735982315756,
+      "q3": 0.3554331011362548,
+      "med_us": 0.3889999999999619,
+      "q1_us": 0.38399999999987766,
+      "q3_us": 0.4040000000000162
+    },
+    {
+      "model": "mlp",
+      "view": "operator",
+      "category": "sigmoid",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "mlp",
+      "view": "semantic",
+      "category": "ReLU",
+      "med_share": 2.5311009930806208,
+      "q1": 2.470708502735098,
+      "q3": 2.5802412897015996,
+      "med_us": 2.8239999999999115,
+      "q1_us": 2.746999999999993,
+      "q3_us": 2.884500000000064
+    },
+    {
+      "model": "mlp",
+      "view": "semantic",
+      "category": "SSA",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "mlp",
+      "view": "semantic",
+      "category": "affine",
+      "med_share": 18.769265306474924,
+      "q1": 18.509581138999796,
+      "q3": 19.29010629934679,
+      "med_us": 21.171,
+      "q1_us": 20.57549999999997,
+      "q3_us": 21.64600000000002
+    },
+    {
+      "model": "mlp",
+      "view": "semantic",
+      "category": "ambiguous",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "mlp",
+      "view": "semantic",
+      "category": "instrumentation",
+      "med_share": 77.75803171218146,
+      "q1": 77.10118417240324,
+      "q3": 78.15745678239033,
+      "med_us": 87.24900000000012,
+      "q1_us": 84.7244999999999,
+      "q3_us": 90.24150000000009
+    },
+    {
+      "model": "mlp",
+      "view": "semantic",
+      "category": "mask",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "mlp",
+      "view": "semantic",
+      "category": "other",
+      "med_share": 0.8613374066530638,
+      "q1": 0.8280353254480339,
+      "q3": 0.8945579050720617,
+      "med_us": 0.9560000000000604,
+      "q1_us": 0.9204999999999979,
+      "q3_us": 1.020999999999995
+    },
+    {
+      "model": "param_matched_mlp",
+      "view": "operator",
+      "category": "ReLU",
+      "med_share": 2.575896177619826,
+      "q1": 2.512764659492064,
+      "q3": 2.590203939588258,
+      "med_us": 2.7570000000001267,
+      "q1_us": 2.715999999999994,
+      "q3_us": 2.993500000000057
+    },
+    {
+      "model": "param_matched_mlp",
+      "view": "operator",
+      "category": "addition",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "param_matched_mlp",
+      "view": "operator",
+      "category": "copy_layout",
+      "med_share": 9.299323591676492,
+      "q1": 9.203475946832068,
+      "q3": 9.429024043521771,
+      "med_us": 9.92100000000003,
+      "q1_us": 9.873499999999868,
+      "q3_us": 10.848499999999909
+    },
+    {
+      "model": "param_matched_mlp",
+      "view": "operator",
+      "category": "instrumentation",
+      "med_share": 78.03699464937243,
+      "q1": 77.85851376862863,
+      "q3": 78.33046691462995,
+      "med_us": 85.51800000000006,
+      "q1_us": 83.02199999999996,
+      "q3_us": 90.61000000000008
+    },
+    {
+      "model": "param_matched_mlp",
+      "view": "operator",
+      "category": "linear_algebra",
+      "med_share": 9.695186194368672,
+      "q1": 9.408192873768915,
+      "q3": 9.928363192067033,
+      "med_us": 10.637999999999856,
+      "q1_us": 10.291500000000031,
+      "q3_us": 11.605500000000122
+    },
+    {
+      "model": "param_matched_mlp",
+      "view": "operator",
+      "category": "multiplication",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "param_matched_mlp",
+      "view": "operator",
+      "category": "other",
+      "med_share": 0.3501683501682479,
+      "q1": 0.33543383411991357,
+      "q3": 0.36142044318761574,
+      "med_us": 0.390999999999949,
+      "q1_us": 0.37250000000005934,
+      "q3_us": 0.3994999999999439
+    },
+    {
+      "model": "param_matched_mlp",
+      "view": "operator",
+      "category": "sigmoid",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "param_matched_mlp",
+      "view": "semantic",
+      "category": "ReLU",
+      "med_share": 2.5758961776198257,
+      "q1": 2.512764659492064,
+      "q3": 2.590203939588258,
+      "med_us": 2.7570000000001267,
+      "q1_us": 2.715999999999994,
+      "q3_us": 2.993500000000057
+    },
+    {
+      "model": "param_matched_mlp",
+      "view": "semantic",
+      "category": "SSA",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "param_matched_mlp",
+      "view": "semantic",
+      "category": "affine",
+      "med_share": 18.469456469456432,
+      "q1": 18.281633641237434,
+      "q3": 18.736906214788206,
+      "med_us": 20.26300000000001,
+      "q1_us": 19.55649999999998,
+      "q3_us": 21.971499999999963
+    },
+    {
+      "model": "param_matched_mlp",
+      "view": "semantic",
+      "category": "ambiguous",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "param_matched_mlp",
+      "view": "semantic",
+      "category": "instrumentation",
+      "med_share": 78.03699464937242,
+      "q1": 77.85851376862863,
+      "q3": 78.33046691462995,
+      "med_us": 85.51800000000006,
+      "q1_us": 83.02199999999996,
+      "q3_us": 90.61000000000008
+    },
+    {
+      "model": "param_matched_mlp",
+      "view": "semantic",
+      "category": "mask",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "param_matched_mlp",
+      "view": "semantic",
+      "category": "other",
+      "med_share": 0.8433589783307509,
+      "q1": 0.8172792801096908,
+      "q3": 0.8733075557730889,
+      "med_us": 0.9050000000001112,
+      "q1_us": 0.8890000000000178,
+      "q3_us": 1.020499999999961
+    },
+    {
+      "model": "s3litenet",
+      "view": "operator",
+      "category": "ReLU",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "s3litenet",
+      "view": "operator",
+      "category": "addition",
+      "med_share": 2.098070208124195,
+      "q1": 2.0615726456406307,
+      "q3": 2.133316083867998,
+      "med_us": 3.70199999999996,
+      "q1_us": 3.6034999999999857,
+      "q3_us": 3.789500000000111
+    },
+    {
+      "model": "s3litenet",
+      "view": "operator",
+      "category": "copy_layout",
+      "med_share": 6.005933070797784,
+      "q1": 5.932336459310962,
+      "q3": 6.130871033349504,
+      "med_us": 10.688000000000308,
+      "q1_us": 10.374499999999948,
+      "q3_us": 11.119500000000063
+    },
+    {
+      "model": "s3litenet",
+      "view": "operator",
+      "category": "instrumentation",
+      "med_share": 77.72459416134183,
+      "q1": 77.37354336233994,
+      "q3": 77.91116275941626,
+      "med_us": 137.2340000000001,
+      "q1_us": 132.917,
+      "q3_us": 140.73499999999996
+    },
+    {
+      "model": "s3litenet",
+      "view": "operator",
+      "category": "linear_algebra",
+      "med_share": 6.250640201222326,
+      "q1": 6.057481152105237,
+      "q3": 6.368453556690174,
+      "med_us": 10.910999999999854,
+      "q1_us": 10.604499999999867,
+      "q3_us": 11.42199999999973
+    },
+    {
+      "model": "s3litenet",
+      "view": "operator",
+      "category": "multiplication",
+      "med_share": 4.770839374349679,
+      "q1": 4.621572132604541,
+      "q3": 4.837568297292965,
+      "med_us": 8.293999999999592,
+      "q1_us": 8.227999999999984,
+      "q3_us": 8.54849999999982
+    },
+    {
+      "model": "s3litenet",
+      "view": "operator",
+      "category": "other",
+      "med_share": 0.228765236789102,
+      "q1": 0.22608153623537441,
+      "q3": 0.2325258550468968,
+      "med_us": 0.4040000000001023,
+      "q1_us": 0.3930000000000204,
+      "q3_us": 0.4170000000000187
+    },
+    {
+      "model": "s3litenet",
+      "view": "operator",
+      "category": "sigmoid",
+      "med_share": 2.92917293940522,
+      "q1": 2.9117500040779745,
+      "q3": 2.9853395193817827,
+      "med_us": 5.2390000000003205,
+      "q1_us": 5.068500000000119,
+      "q3_us": 5.358500000000053
+    },
+    {
+      "model": "s3litenet",
+      "view": "semantic",
+      "category": "ReLU",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "s3litenet",
+      "view": "semantic",
+      "category": "SSA",
+      "med_share": 7.1209305607828695,
+      "q1": 6.98704168893399,
+      "q3": 7.167001467705836,
+      "med_us": 12.565999999999846,
+      "q1_us": 12.150999999999943,
+      "q3_us": 12.758000000000036
+    },
+    {
+      "model": "s3litenet",
+      "view": "semantic",
+      "category": "affine",
+      "med_share": 11.972599688126508,
+      "q1": 11.735315551686286,
+      "q3": 12.068649465430845,
+      "med_us": 20.89000000000032,
+      "q1_us": 20.372000000000096,
+      "q3_us": 21.965500000000045
+    },
+    {
+      "model": "s3litenet",
+      "view": "semantic",
+      "category": "ambiguous",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "s3litenet",
+      "view": "semantic",
+      "category": "instrumentation",
+      "med_share": 77.72459416134183,
+      "q1": 77.37354336233994,
+      "q3": 77.91116275941627,
+      "med_us": 137.2340000000001,
+      "q1_us": 132.917,
+      "q3_us": 140.73499999999996
+    },
+    {
+      "model": "s3litenet",
+      "view": "semantic",
+      "category": "mask",
+      "med_share": 2.7063218669643128,
+      "q1": 2.662354551356292,
+      "q3": 2.7540256033220762,
+      "med_us": 4.763000000000146,
+      "q1_us": 4.666499999999875,
+      "q3_us": 4.945999999999879
+    },
+    {
+      "model": "s3litenet",
+      "view": "semantic",
+      "category": "other",
+      "med_share": 0.5498035603618866,
+      "q1": 0.536812316349158,
+      "q3": 0.5575327740100833,
+      "med_us": 0.9620000000001738,
+      "q1_us": 0.9505000000001336,
+      "q3_us": 1.0194999999999328
+    },
+    {
+      "model": "s3litenet_no_asb",
+      "view": "operator",
+      "category": "ReLU",
+      "med_share": 2.478388207083952,
+      "q1": 2.4365428203405823,
+      "q3": 2.5220399462639915,
+      "med_us": 2.817999999999957,
+      "q1_us": 2.768000000000073,
+      "q3_us": 2.909499999999949
+    },
+    {
+      "model": "s3litenet_no_asb",
+      "view": "operator",
+      "category": "addition",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "s3litenet_no_asb",
+      "view": "operator",
+      "category": "copy_layout",
+      "med_share": 8.94340093381331,
+      "q1": 8.846542254125389,
+      "q3": 9.187285517235303,
+      "med_us": 10.164999999999932,
+      "q1_us": 10.048,
+      "q3_us": 10.417999999999951
+    },
+    {
+      "model": "s3litenet_no_asb",
+      "view": "operator",
+      "category": "instrumentation",
+      "med_share": 78.7460138721976,
+      "q1": 78.33957939114727,
+      "q3": 79.18086016992353,
+      "med_us": 89.19500000000002,
+      "q1_us": 86.8220000000002,
+      "q3_us": 91.26349999999995
+    },
+    {
+      "model": "s3litenet_no_asb",
+      "view": "operator",
+      "category": "linear_algebra",
+      "med_share": 9.342462701276208,
+      "q1": 9.080374692255074,
+      "q3": 9.607983105014256,
+      "med_us": 10.649000000000068,
+      "q1_us": 10.327000000000044,
+      "q3_us": 10.970000000000063
+    },
+    {
+      "model": "s3litenet_no_asb",
+      "view": "operator",
+      "category": "multiplication",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "s3litenet_no_asb",
+      "view": "operator",
+      "category": "other",
+      "med_share": 0.3472780779531698,
+      "q1": 0.3427734475336562,
+      "q3": 0.3519356487965291,
+      "med_us": 0.3869999999999791,
+      "q1_us": 0.3824999999999984,
+      "q3_us": 0.4179999999998669
+    },
+    {
+      "model": "s3litenet_no_asb",
+      "view": "operator",
+      "category": "sigmoid",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "s3litenet_no_asb",
+      "view": "semantic",
+      "category": "ReLU",
+      "med_share": 2.478388207083952,
+      "q1": 2.4365428203405823,
+      "q3": 2.5220399462639915,
+      "med_us": 2.817999999999957,
+      "q1_us": 2.768000000000073,
+      "q3_us": 2.909499999999949
+    },
+    {
+      "model": "s3litenet_no_asb",
+      "view": "semantic",
+      "category": "SSA",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "s3litenet_no_asb",
+      "view": "semantic",
+      "category": "affine",
+      "med_share": 17.923144617189934,
+      "q1": 17.524882913980917,
+      "q3": 18.331352070233933,
+      "med_us": 20.30599999999995,
+      "q1_us": 19.897500000000015,
+      "q3_us": 20.761500000000108
+    },
+    {
+      "model": "s3litenet_no_asb",
+      "view": "semantic",
+      "category": "ambiguous",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "s3litenet_no_asb",
+      "view": "semantic",
+      "category": "instrumentation",
+      "med_share": 78.7460138721976,
+      "q1": 78.33957939114727,
+      "q3": 79.18086016992353,
+      "med_us": 89.19500000000002,
+      "q1_us": 86.8220000000002,
+      "q3_us": 91.26349999999995
+    },
+    {
+      "model": "s3litenet_no_asb",
+      "view": "semantic",
+      "category": "mask",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "s3litenet_no_asb",
+      "view": "semantic",
+      "category": "other",
+      "med_share": 0.8070262951614549,
+      "q1": 0.7897173811027293,
+      "q3": 0.816165730079647,
+      "med_us": 0.9060000000000562,
+      "q1_us": 0.8910000000000581,
+      "q3_us": 0.9505000000000744
+    },
+    {
+      "model": "s3litenet_no_ssa",
+      "view": "operator",
+      "category": "ReLU",
+      "med_share": 1.806293056245224,
+      "q1": 1.7754214930837022,
+      "q3": 1.8735165804905116,
+      "med_us": 2.8780000000000387,
+      "q1_us": 2.7259999999999773,
+      "q3_us": 3.3934999999999644
+    },
+    {
+      "model": "s3litenet_no_ssa",
+      "view": "operator",
+      "category": "addition",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "s3litenet_no_ssa",
+      "view": "operator",
+      "category": "copy_layout",
+      "med_share": 7.161805550745688,
+      "q1": 7.080479731880068,
+      "q3": 7.414563961669858,
+      "med_us": 11.290000000000235,
+      "q1_us": 10.940500000000085,
+      "q3_us": 12.999499999999765
+    },
+    {
+      "model": "s3litenet_no_ssa",
+      "view": "operator",
+      "category": "instrumentation",
+      "med_share": 79.65061292231852,
+      "q1": 79.00958311357576,
+      "q3": 80.10318814828958,
+      "med_us": 124.006,
+      "q1_us": 122.0210000000001,
+      "q3_us": 133.51249999999987
+    },
+    {
+      "model": "s3litenet_no_ssa",
+      "view": "operator",
+      "category": "linear_algebra",
+      "med_share": 7.606017334705891,
+      "q1": 7.525160523001675,
+      "q3": 7.807794105940507,
+      "med_us": 12.21900000000018,
+      "q1_us": 11.573499999999756,
+      "q3_us": 13.063000000000024
+    },
+    {
+      "model": "s3litenet_no_ssa",
+      "view": "operator",
+      "category": "multiplication",
+      "med_share": 1.6992821089368348,
+      "q1": 1.6502775356124078,
+      "q3": 1.747850440062786,
+      "med_us": 2.6429999999999176,
+      "q1_us": 2.5445000000000215,
+      "q3_us": 2.9015000000000457
+    },
+    {
+      "model": "s3litenet_no_ssa",
+      "view": "operator",
+      "category": "other",
+      "med_share": 0.2583601766678302,
+      "q1": 0.25417514596154694,
+      "q3": 0.26409100158968923,
+      "med_us": 0.4180000000000882,
+      "q1_us": 0.39449999999999286,
+      "q3_us": 0.44400000000010686
+    },
+    {
+      "model": "s3litenet_no_ssa",
+      "view": "operator",
+      "category": "sigmoid",
+      "med_share": 1.4810562571756536,
+      "q1": 1.4450295020824457,
+      "q3": 1.5667201006279807,
+      "med_us": 2.3010000000000175,
+      "q1_us": 2.2280000000000246,
+      "q3_us": 2.694999999999958
+    },
+    {
+      "model": "s3litenet_no_ssa",
+      "view": "semantic",
+      "category": "ReLU",
+      "med_share": 1.806293056245224,
+      "q1": 1.7754214930837025,
+      "q3": 1.8735165804905118,
+      "med_us": 2.8780000000000387,
+      "q1_us": 2.7259999999999773,
+      "q3_us": 3.3934999999999644
+    },
+    {
+      "model": "s3litenet_no_ssa",
+      "view": "semantic",
+      "category": "SSA",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "s3litenet_no_ssa",
+      "view": "semantic",
+      "category": "affine",
+      "med_share": 14.501282366581254,
+      "q1": 14.298365032291493,
+      "q3": 14.743539709874753,
+      "med_us": 22.842999999999915,
+      "q1_us": 22.070500000000013,
+      "q3_us": 24.941500000000104
+    },
+    {
+      "model": "s3litenet_no_ssa",
+      "view": "semantic",
+      "category": "ambiguous",
+      "med_share": 0.0,
+      "q1": 0.0,
+      "q3": 0.0,
+      "med_us": 0.0,
+      "q1_us": 0.0,
+      "q3_us": 0.0
+    },
+    {
+      "model": "s3litenet_no_ssa",
+      "view": "semantic",
+      "category": "instrumentation",
+      "med_share": 79.65061292231853,
+      "q1": 79.00958311357576,
+      "q3": 80.10318814828958,
+      "med_us": 124.006,
+      "q1_us": 122.0210000000001,
+      "q3_us": 133.51249999999987
+    },
+    {
+      "model": "s3litenet_no_ssa",
+      "view": "semantic",
+      "category": "mask",
+      "med_share": 3.189426972298641,
+      "q1": 3.0953070376948535,
+      "q3": 3.374951368149042,
+      "med_us": 4.952000000000043,
+      "q1_us": 4.756499999999902,
+      "q3_us": 5.507500000000006
+    },
+    {
+      "model": "s3litenet_no_ssa",
+      "view": "semantic",
+      "category": "other",
+      "med_share": 0.621982725780363,
+      "q1": 0.6101126052372733,
+      "q3": 0.6299887269955577,
+      "med_us": 0.984999999999868,
+      "q1_us": 0.9465000000000616,
+      "q3_us": 1.1380000000001358
+    }
+  ],
+  "profile_total_self_per_call": {
+    "compact_mlp": {
+      "median": 111.14500000000005,
+      "q1": 106.89500000000005,
+      "q3": 117.59400000000002
+    },
+    "mlp": {
+      "median": 111.86799999999995,
+      "q1": 108.70149999999998,
+      "q3": 116.19749999999996
+    },
+    "param_matched_mlp": {
+      "median": 109.46500000000003,
+      "q1": 106.4475,
+      "q3": 116.74699999999999
+    },
+    "s3litenet": {
+      "median": 176.965,
+      "q1": 171.48850000000004,
+      "q3": 180.6534999999999
+    },
+    "s3litenet_no_asb": {
+      "median": 113.01700000000007,
+      "q1": 110.25050000000003,
+      "q3": 117.28549999999998
+    },
+    "s3litenet_no_ssa": {
+      "median": 155.26300000000006,
+      "q1": 153.47100000000003,
+      "q3": 167.33249999999998
+    }
+  },
+  "observer": {
+    "compact_mlp": {
+      "annot_med": 3.5796619962444027,
+      "annot_q1": 3.391160142835746,
+      "annot_q3": 4.0733777738893,
+      "prof_med": 4.32615917954644,
+      "prof_q1": 4.235656780007275,
+      "prof_q3": 4.72687581924281,
+      "native_us_per_call_med": 25.221999999999998
+    },
+    "mlp": {
+      "annot_med": 3.51342545340347,
+      "annot_q1": 3.3666958240736595,
+      "annot_q3": 3.815770061131091,
+      "prof_med": 4.62442995515019,
+      "prof_q1": 4.30759172906599,
+      "prof_q3": 4.702304884240059,
+      "native_us_per_call_med": 25.474
+    },
+    "param_matched_mlp": {
+      "annot_med": 3.6996597320928633,
+      "annot_q1": 3.5131865242651727,
+      "annot_q3": 3.95852933860494,
+      "prof_med": 4.5186191284663275,
+      "prof_q1": 4.2615139576488215,
+      "prof_q3": 4.653611477046713,
+      "native_us_per_call_med": 25.589000000000002
+    },
+    "s3litenet": {
+      "annot_med": 2.997692535670435,
+      "annot_q1": 2.842887605761624,
+      "annot_q3": 3.0772355130372775,
+      "prof_med": 3.5381173736199885,
+      "prof_q1": 3.3496577356043185,
+      "prof_q3": 3.6656111384661383,
+      "native_us_per_call_med": 50.486999999999995
+    },
+    "s3litenet_no_asb": {
+      "annot_med": 3.371180399349414,
+      "annot_q1": 3.254155186991487,
+      "annot_q3": 3.4769036046363917,
+      "prof_med": 4.217929632184743,
+      "prof_q1": 3.9792805147777623,
+      "prof_q3": 4.526640338548763,
+      "native_us_per_call_med": 27.974
+    },
+    "s3litenet_no_ssa": {
+      "annot_med": 3.5944515902712815,
+      "annot_q1": 3.5072042556353837,
+      "annot_q3": 3.8354536654481084,
+      "prof_med": 4.565079184878242,
+      "prof_q1": 4.333934146162472,
+      "prof_q3": 4.729582023127307,
+      "native_us_per_call_med": 35.616
+    }
+  },
+  "memory": {
+    "s3litenet": {
+      "load": {
+        "median": 1089536.0,
+        "q1": 1085440.0,
+        "q3": 1110016.0,
+        "min": 1024000.0,
+        "max": 1179648.0,
+        "threshold": 4096,
+        "unresolved": false,
+        "n_unresolved": 0,
+        "n": 15
+      },
+      "forward": {
+        "median": 32768.0,
+        "q1": 28672.0,
+        "q3": 36864.0,
+        "min": 0.0,
+        "max": 139264.0,
+        "threshold": 94208.0,
+        "unresolved": true,
+        "n_unresolved": 12,
+        "n": 15
+      },
+      "total": {
+        "median": 1896448.0,
+        "q1": 1861632.0,
+        "q3": 1941504.0,
+        "min": 1810432.0,
+        "max": 1978368.0,
+        "threshold": 106496.0,
+        "unresolved": false,
+        "n_unresolved": 0,
+        "n": 15
+      }
+    },
+    "compact_mlp": {
+      "load": {
+        "median": 897024.0,
+        "q1": 876544.0,
+        "q3": 937984.0,
+        "min": 839680.0,
+        "max": 937984.0,
+        "threshold": 4096,
+        "unresolved": false,
+        "n_unresolved": 0,
+        "n": 15
+      },
+      "forward": {
+        "median": 32768.0,
+        "q1": 28672.0,
+        "q3": 32768.0,
+        "min": 20480.0,
+        "max": 98304.0,
+        "threshold": 94208.0,
+        "unresolved": true,
+        "n_unresolved": 14,
+        "n": 15
+      },
+      "total": {
+        "median": 1585152.0,
+        "q1": 1560576.0,
+        "q3": 1615872.0,
+        "min": 1519616.0,
+        "max": 1617920.0,
+        "threshold": 106496.0,
+        "unresolved": false,
+        "n_unresolved": 0,
+        "n": 15
+      }
+    },
+    "param_matched_mlp": {
+      "load": {
+        "median": 876544.0,
+        "q1": 856064.0,
+        "q3": 911360.0,
+        "min": 835584.0,
+        "max": 995328.0,
+        "threshold": 4096,
+        "unresolved": false,
+        "n_unresolved": 0,
+        "n": 15
+      },
+      "forward": {
+        "median": 32768.0,
+        "q1": 28672.0,
+        "q3": 94208.0,
+        "min": 24576.0,
+        "max": 98304.0,
+        "threshold": 94208.0,
+        "unresolved": true,
+        "n_unresolved": 12,
+        "n": 15
+      },
+      "total": {
+        "median": 1589248.0,
+        "q1": 1552384.0,
+        "q3": 1630208.0,
+        "min": 1515520.0,
+        "max": 1716224.0,
+        "threshold": 106496.0,
+        "unresolved": false,
+        "n_unresolved": 0,
+        "n": 15
+      }
+    },
+    "mlp": {
+      "load": {
+        "median": 888832.0,
+        "q1": 884736.0,
+        "q3": 921600.0,
+        "min": 847872.0,
+        "max": 983040.0,
+        "threshold": 4096,
+        "unresolved": false,
+        "n_unresolved": 0,
+        "n": 15
+      },
+      "forward": {
+        "median": 28672.0,
+        "q1": 28672.0,
+        "q3": 63488.0,
+        "min": 16384.0,
+        "max": 98304.0,
+        "threshold": 94208.0,
+        "unresolved": true,
+        "n_unresolved": 14,
+        "n": 15
+      },
+      "total": {
+        "median": 1593344.0,
+        "q1": 1572864.0,
+        "q3": 1626112.0,
+        "min": 1523712.0,
+        "max": 1658880.0,
+        "threshold": 106496.0,
+        "unresolved": false,
+        "n_unresolved": 0,
+        "n": 15
+      }
+    },
+    "blank": {
+      "load": {
+        "median": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "threshold": 4096,
+        "unresolved": true,
+        "n_unresolved": 15,
+        "n": 15
+      },
+      "forward": {
+        "median": 28672.0,
+        "q1": 26624.0,
+        "q3": 28672.0,
+        "min": 0.0,
+        "max": 94208.0,
+        "threshold": 94208.0,
+        "unresolved": true,
+        "n_unresolved": 15,
+        "n": 15
+      },
+      "total": {
+        "median": 40960.0,
+        "q1": 40960.0,
+        "q3": 55296.0,
+        "min": 12288.0,
+        "max": 106496.0,
+        "threshold": 106496.0,
+        "unresolved": true,
+        "n_unresolved": 15,
+        "n": 15
+      }
+    }
+  },
+  "memory_poll": {
+    "median_of_median_ms": 5.499999999301508,
+    "max_ms": 8.318700012750924,
+    "samples_active_min": 908,
+    "samples_active_med": 914.0,
+    "page": 4096
+  },
+  "memory_abs": {
+    "s3litenet": {
+      "baseline_bytes": 300220416.0,
+      "loaded_bytes": 301293568.0,
+      "warm_idle_bytes": 302047232.0,
+      "active_peak_bytes": 302075904.0,
+      "load_peak_bytes": 301293568.0,
+      "warmup_peak_bytes": 302047232.0
+    },
+    "compact_mlp": {
+      "baseline_bytes": 300294144.0,
+      "loaded_bytes": 301228032.0,
+      "warm_idle_bytes": 301875200.0,
+      "active_peak_bytes": 301903872.0,
+      "load_peak_bytes": 301228032.0,
+      "warmup_peak_bytes": 301875200.0
+    },
+    "param_matched_mlp": {
+      "baseline_bytes": 300220416.0,
+      "loaded_bytes": 301121536.0,
+      "warm_idle_bytes": 301768704.0,
+      "active_peak_bytes": 301797376.0,
+      "load_peak_bytes": 301121536.0,
+      "warmup_peak_bytes": 301768704.0
+    },
+    "mlp": {
+      "baseline_bytes": 300351488.0,
+      "loaded_bytes": 301232128.0,
+      "warm_idle_bytes": 301875200.0,
+      "active_peak_bytes": 301903872.0,
+      "load_peak_bytes": 301232128.0,
+      "warmup_peak_bytes": 301875200.0
+    },
+    "blank": {
+      "baseline_bytes": 300253184.0,
+      "loaded_bytes": 300253184.0,
+      "warm_idle_bytes": 300265472.0,
+      "active_peak_bytes": 300290048.0,
+      "load_peak_bytes": 300253184.0,
+      "warmup_peak_bytes": 300265472.0
+    }
+  },
+  "memory_private": {
+    "s3litenet": {
+      "load": 114688.0,
+      "forward": 0.0,
+      "total": 118784.0
+    },
+    "compact_mlp": {
+      "load": 69632.0,
+      "forward": 0.0,
+      "total": 69632.0
+    },
+    "param_matched_mlp": {
+      "load": 45056.0,
+      "forward": 0.0,
+      "total": 81920.0
+    },
+    "mlp": {
+      "load": 45056.0,
+      "forward": 0.0,
+      "total": 81920.0
+    },
+    "blank": {
+      "load": 0.0,
+      "forward": 0.0,
+      "total": 0.0
+    }
+  },
+  "inventory": {
+    "before": {
+      "files": 1284,
+      "total_bytes": 1217366329,
+      "sorted_relpath_hash_digest": "7beee56cf30542edbf6d3790ef74b43ff49e00d2e34aedaf1cf112fa71bd42c4",
+      "head": "2f07ae26a457dc0230a42dba413a6b4f753c65f2"
+    },
+    "after": {
+      "files": 1284,
+      "total_bytes": 1217366329,
+      "sorted_relpath_hash_digest": "7beee56cf30542edbf6d3790ef74b43ff49e00d2e34aedaf1cf112fa71bd42c4",
+      "head": "2f07ae26a457dc0230a42dba413a6b4f753c65f2"
+    }
+  },
+  "checks_status": {
+    "PASS": 154,
+    "INFO": 3,
+    "FLAG": 1
+  },
+  "checks_nonpass": [
+    {
+      "check_id": "s2.checkpoint_file_vs_serialized",
+      "status": "INFO",
+      "expected": "recorded separately",
+      "observed": "100/100 rows differ in size; max |file - in-memory| = 369 bytes",
+      "explanation": "checkpoint archive on disk vs in-memory torch.save(state_dict) (repository convention); not equated"
+    },
+    {
+      "check_id": "timing.context_review_s3litenet",
+      "status": "FLAG",
+      "expected": "|change| <= 10%",
+      "observed": "+11.22%",
+      "explanation": "ablation-session mean round median vs historical (core four); >10% triggers context review, not exclusion"
+    },
+    {
+      "check_id": "profile.excluded_events",
+      "status": "INFO",
+      "expected": "recorded",
+      "observed": "0",
+      "explanation": "events outside forward scopes excluded (profiler infrastructure / output handling)"
+    },
+    {
+      "check_id": "profile.unclassified_names",
+      "status": "INFO",
+      "expected": "documented",
+      "observed": "aten::dropout|aten::resolve_conj",
+      "explanation": "operator names mapped to 'other'"
+    }
+  ]
+}

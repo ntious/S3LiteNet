@@ -1,0 +1,5 @@
+dataset,test_rows,overlap_rows,unseen_rows,overlap_positives,unseen_positives,train_ambiguous_test_rows,opposite_only_test_rows,hash_byte_disagreements
+unsw_nb15,27857,1416,26441,814,11049,323,136,0
+nsl_kdd,29578,7124,22454,5788,8397,39,48,0
+cic_ids2017,446793,126849,319944,14232,53069,53703,182,0
+ton_iot,18747,16666,2081,12164,1799,418,13,0

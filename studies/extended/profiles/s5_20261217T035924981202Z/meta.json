@@ -1,0 +1,93 @@
+{
+  "run_id": "s5_20261217T035924981202Z",
+  "scripts": {
+    "common.py": "fcd424cd34756d743c653392ce7c69aba58401d011ba62861d162ef76e8267be",
+    "s5_profile.py": "9988edda3c0fc6cd26b07a40b73fe771539fa1e614dd6d65c7a6797769bc744f"
+  },
+  "environment": {
+    "python": "3.12.13",
+    "implementation": "CPython",
+    "os": "Windows 11 build 10.0.26300",
+    "machine": "AMD64",
+    "cpu_count_logical": 28,
+    "torch": "2.6.0+cpu",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "scikit_learn": "1.6.1",
+    "lightgbm": "4.6.0",
+    "pyarrow": "19.0.1",
+    "torch_parallel_backend": "OpenMP",
+    "dont_write_bytecode": true,
+    "env_threads": {
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    }
+  },
+  "torch_threads": 1,
+  "interop": 1,
+  "block_order": [
+    [
+      42,
+      2
+    ],
+    [
+      87,
+      1
+    ],
+    [
+      13,
+      0
+    ],
+    [
+      13,
+      1
+    ],
+    [
+      21,
+      0
+    ],
+    [
+      87,
+      0
+    ],
+    [
+      21,
+      1
+    ],
+    [
+      101,
+      0
+    ],
+    [
+      42,
+      0
+    ],
+    [
+      21,
+      2
+    ],
+    [
+      13,
+      2
+    ],
+    [
+      101,
+      2
+    ],
+    [
+      87,
+      2
+    ],
+    [
+      101,
+      1
+    ],
+    [
+      42,
+      1
+    ]
+  ]
+}

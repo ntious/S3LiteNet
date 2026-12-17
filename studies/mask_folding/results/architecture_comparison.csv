@@ -1,0 +1,4 @@
+implementation,training_parameters_source,trainable_parameters_of_module,inference_coefficients,stored_tensors,dtype,raw_float32_bytes,serialized_bytes,dense_linear_macs,ssa_coefficients,mask_coefficients,serialized_bytes_min,serialized_bytes_max
+folded,313,0,295,12,torch.float32,1180,5170,222,54,0,5170,5170
+original,313,313,313,14,torch.float32,1252,5804,222,54,18,5804,5804
+precomputed_mask,313,0,313,14,torch.float32,1252,5804,222,54,18,5804,5804

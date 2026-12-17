@@ -1,0 +1,14 @@
+op,s3litenet_folded,s3litenet_original,s3litenet_precomputed_mask
+aten::add,4.0,4.0,4.0
+aten::addmm,3.0,3.0,3.0
+aten::as_strided,7.0,7.0,7.0
+aten::copy_,3.0,3.0,3.0
+aten::dropout,2.0,2.0,2.0
+aten::expand,3.0,3.0,3.0
+aten::linear,3.0,3.0,3.0
+aten::mul,6.0,8.0,8.0
+aten::resolve_conj,6.0,6.0,6.0
+aten::sigmoid,4.0,6.0,4.0
+aten::squeeze,1.0,1.0,1.0
+aten::t,3.0,3.0,3.0
+aten::transpose,3.0,3.0,3.0

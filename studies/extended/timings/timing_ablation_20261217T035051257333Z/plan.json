@@ -1,0 +1,1272 @@
+{
+  "run_id": "timing_ablation_20261217T035051257333Z",
+  "session": "ablation",
+  "schedule_seed": 20261216,
+  "worker_order": [
+    "ablation_t1"
+  ],
+  "workers": {
+    "ablation_t1": {
+      "session": "ablation",
+      "threads": 1,
+      "conditions": [
+        {
+          "index": 0,
+          "batch": 1,
+          "blocks": [
+            {
+              "block": 0,
+              "seed": 87,
+              "round": 0,
+              "order": [
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                }
+              ]
+            },
+            {
+              "block": 1,
+              "seed": 101,
+              "round": 0,
+              "order": [
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "compact_mlp"
+                }
+              ]
+            },
+            {
+              "block": 2,
+              "seed": 101,
+              "round": 1,
+              "order": [
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet"
+                }
+              ]
+            },
+            {
+              "block": 3,
+              "seed": 87,
+              "round": 1,
+              "order": [
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                }
+              ]
+            },
+            {
+              "block": 4,
+              "seed": 13,
+              "round": 0,
+              "order": [
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "compact_mlp"
+                }
+              ]
+            },
+            {
+              "block": 5,
+              "seed": 87,
+              "round": 2,
+              "order": [
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                }
+              ]
+            },
+            {
+              "block": 6,
+              "seed": 21,
+              "round": 0,
+              "order": [
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                }
+              ]
+            },
+            {
+              "block": 7,
+              "seed": 42,
+              "round": 0,
+              "order": [
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "mlp"
+                }
+              ]
+            },
+            {
+              "block": 8,
+              "seed": 42,
+              "round": 1,
+              "order": [
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "mlp"
+                }
+              ]
+            },
+            {
+              "block": 9,
+              "seed": 42,
+              "round": 2,
+              "order": [
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "mlp"
+                }
+              ]
+            },
+            {
+              "block": 10,
+              "seed": 21,
+              "round": 1,
+              "order": [
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "s3litenet"
+                }
+              ]
+            },
+            {
+              "block": 11,
+              "seed": 87,
+              "round": 3,
+              "order": [
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                }
+              ]
+            },
+            {
+              "block": 12,
+              "seed": 42,
+              "round": 3,
+              "order": [
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                }
+              ]
+            },
+            {
+              "block": 13,
+              "seed": 87,
+              "round": 4,
+              "order": [
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                }
+              ]
+            },
+            {
+              "block": 14,
+              "seed": 101,
+              "round": 2,
+              "order": [
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                }
+              ]
+            },
+            {
+              "block": 15,
+              "seed": 101,
+              "round": 3,
+              "order": [
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "s3litenet"
+                }
+              ]
+            },
+            {
+              "block": 16,
+              "seed": 87,
+              "round": 5,
+              "order": [
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "compact_mlp"
+                }
+              ]
+            },
+            {
+              "block": 17,
+              "seed": 87,
+              "round": 6,
+              "order": [
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "param_matched_mlp"
+                }
+              ]
+            },
+            {
+              "block": 18,
+              "seed": 13,
+              "round": 1,
+              "order": [
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "mlp"
+                }
+              ]
+            },
+            {
+              "block": 19,
+              "seed": 13,
+              "round": 2,
+              "order": [
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                }
+              ]
+            },
+            {
+              "block": 20,
+              "seed": 21,
+              "round": 2,
+              "order": [
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "s3litenet"
+                }
+              ]
+            },
+            {
+              "block": 21,
+              "seed": 42,
+              "round": 4,
+              "order": [
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "mlp"
+                }
+              ]
+            },
+            {
+              "block": 22,
+              "seed": 13,
+              "round": 3,
+              "order": [
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet"
+                }
+              ]
+            },
+            {
+              "block": 23,
+              "seed": 101,
+              "round": 4,
+              "order": [
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "param_matched_mlp"
+                }
+              ]
+            },
+            {
+              "block": 24,
+              "seed": 21,
+              "round": 3,
+              "order": [
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                }
+              ]
+            },
+            {
+              "block": 25,
+              "seed": 87,
+              "round": 7,
+              "order": [
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "s3litenet"
+                }
+              ]
+            },
+            {
+              "block": 26,
+              "seed": 101,
+              "round": 5,
+              "order": [
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                }
+              ]
+            },
+            {
+              "block": 27,
+              "seed": 21,
+              "round": 4,
+              "order": [
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "mlp"
+                }
+              ]
+            },
+            {
+              "block": 28,
+              "seed": 13,
+              "round": 4,
+              "order": [
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "compact_mlp"
+                }
+              ]
+            },
+            {
+              "block": 29,
+              "seed": 42,
+              "round": 5,
+              "order": [
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                }
+              ]
+            },
+            {
+              "block": 30,
+              "seed": 42,
+              "round": 6,
+              "order": [
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "mlp"
+                }
+              ]
+            },
+            {
+              "block": 31,
+              "seed": 101,
+              "round": 6,
+              "order": [
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "compact_mlp"
+                }
+              ]
+            },
+            {
+              "block": 32,
+              "seed": 13,
+              "round": 5,
+              "order": [
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "compact_mlp"
+                }
+              ]
+            },
+            {
+              "block": 33,
+              "seed": 13,
+              "round": 6,
+              "order": [
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet"
+                }
+              ]
+            },
+            {
+              "block": 34,
+              "seed": 42,
+              "round": 7,
+              "order": [
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                }
+              ]
+            },
+            {
+              "block": 35,
+              "seed": 42,
+              "round": 8,
+              "order": [
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                }
+              ]
+            },
+            {
+              "block": 36,
+              "seed": 101,
+              "round": 7,
+              "order": [
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "param_matched_mlp"
+                }
+              ]
+            },
+            {
+              "block": 37,
+              "seed": 87,
+              "round": 8,
+              "order": [
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "mlp"
+                }
+              ]
+            },
+            {
+              "block": 38,
+              "seed": 13,
+              "round": 7,
+              "order": [
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "compact_mlp"
+                }
+              ]
+            },
+            {
+              "block": 39,
+              "seed": 13,
+              "round": 8,
+              "order": [
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "mlp"
+                }
+              ]
+            },
+            {
+              "block": 40,
+              "seed": 101,
+              "round": 8,
+              "order": [
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "compact_mlp"
+                }
+              ]
+            },
+            {
+              "block": 41,
+              "seed": 42,
+              "round": 9,
+              "order": [
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "compact_mlp"
+                }
+              ]
+            },
+            {
+              "block": 42,
+              "seed": 21,
+              "round": 5,
+              "order": [
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                }
+              ]
+            },
+            {
+              "block": 43,
+              "seed": 13,
+              "round": 9,
+              "order": [
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet"
+                }
+              ]
+            },
+            {
+              "block": 44,
+              "seed": 21,
+              "round": 6,
+              "order": [
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                }
+              ]
+            },
+            {
+              "block": 45,
+              "seed": 101,
+              "round": 9,
+              "order": [
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "s3litenet"
+                }
+              ]
+            },
+            {
+              "block": 46,
+              "seed": 21,
+              "round": 7,
+              "order": [
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet"
+                }
+              ]
+            },
+            {
+              "block": 47,
+              "seed": 21,
+              "round": 8,
+              "order": [
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "mlp"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                }
+              ]
+            },
+            {
+              "block": 48,
+              "seed": 21,
+              "round": 9,
+              "order": [
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "mlp"
+                }
+              ]
+            },
+            {
+              "block": 49,
+              "seed": 87,
+              "round": 9,
+              "order": [
+                {
+                  "model": "s3litenet_no_ssa"
+                },
+                {
+                  "model": "compact_mlp"
+                },
+                {
+                  "model": "s3litenet"
+                },
+                {
+                  "model": "param_matched_mlp"
+                },
+                {
+                  "model": "s3litenet_no_asb"
+                },
+                {
+                  "model": "mlp"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

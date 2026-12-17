@@ -1,0 +1,24 @@
+{
+  "parts": [
+    "seed_sensitivity",
+    "overlap",
+    "folding"
+  ],
+  "config": "configs/supplementary.yaml",
+  "config_sha256": "cd3913691b032dccb71c682aaec3f9bf2992b01e3ce097ea35b834823aa30e96",
+  "environment": {
+    "python": "3.12.13",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "cpu_count": 28,
+    "torch": "2.6.0+cpu",
+    "numpy": "2.2.6",
+    "scikit_learn": "1.6.1",
+    "pandas": "2.2.3",
+    "lightgbm": "4.6.0",
+    "shap": "0.47.2",
+    "optuna": "4.3.0",
+    "scipy": "1.15.3"
+  },
+  "captured_utc": "2026-12-17T07:24:43.809486+00:00"
+}

@@ -1,0 +1,86 @@
+{
+  "run_id": "timing_sweep_20261217T035138988383Z",
+  "log": [
+    {
+      "order": 0,
+      "worker": "sweep_t4",
+      "returncode": 0,
+      "wall_s": 114.56052136421204,
+      "system_cpu_utilization": 0.06653576492255521,
+      "power_start": {
+        "ac_line": 1,
+        "battery_pct": 98,
+        "energy_saver": 0
+      },
+      "power_end": {
+        "ac_line": 1,
+        "battery_pct": 98,
+        "energy_saver": 0
+      },
+      "stdout_tail": "sweep_t4 batch 1 done\nsweep_t4 batch 128 done\nsweep_t4 batch 8 done\nsweep_t4 batch 16 done\nsweep_t4 batch 64 done\nsweep_t4 batch 32 done\n",
+      "stderr_tail": ""
+    },
+    {
+      "order": 1,
+      "worker": "sweep_t1",
+      "returncode": 0,
+      "wall_s": 123.56549429893494,
+      "system_cpu_utilization": 0.10732251393065828,
+      "power_start": {
+        "ac_line": 1,
+        "battery_pct": 98,
+        "energy_saver": 0
+      },
+      "power_end": {
+        "ac_line": 1,
+        "battery_pct": 98,
+        "energy_saver": 0
+      },
+      "stdout_tail": "sweep_t1 batch 32 done\nsweep_t1 batch 1 done\nsweep_t1 batch 8 done\nsweep_t1 batch 128 done\nsweep_t1 batch 16 done\nsweep_t1 batch 64 done\n",
+      "stderr_tail": ""
+    },
+    {
+      "order": 2,
+      "worker": "sweep_t2",
+      "returncode": 0,
+      "wall_s": 109.42122459411621,
+      "system_cpu_utilization": 0.0914603670042943,
+      "power_start": {
+        "ac_line": 1,
+        "battery_pct": 98,
+        "energy_saver": 0
+      },
+      "power_end": {
+        "ac_line": 1,
+        "battery_pct": 98,
+        "energy_saver": 0
+      },
+      "stdout_tail": "sweep_t2 batch 1 done\nsweep_t2 batch 128 done\nsweep_t2 batch 8 done\nsweep_t2 batch 32 done\nsweep_t2 batch 64 done\nsweep_t2 batch 16 done\n",
+      "stderr_tail": ""
+    },
+    {
+      "order": 3,
+      "worker": "sweep_t8",
+      "returncode": 0,
+      "wall_s": 108.27294778823853,
+      "system_cpu_utilization": 0.09018091850935518,
+      "power_start": {
+        "ac_line": 1,
+        "battery_pct": 98,
+        "energy_saver": 0
+      },
+      "power_end": {
+        "ac_line": 1,
+        "battery_pct": 98,
+        "energy_saver": 0
+      },
+      "stdout_tail": "sweep_t8 batch 16 done\nsweep_t8 batch 128 done\nsweep_t8 batch 64 done\nsweep_t8 batch 1 done\nsweep_t8 batch 32 done\nsweep_t8 batch 8 done\n",
+      "stderr_tail": ""
+    }
+  ],
+  "scripts": {
+    "common.py": "fcd424cd34756d743c653392ce7c69aba58401d011ba62861d162ef76e8267be",
+    "timing_driver.py": "82b30dd22d0ed4d5ad7cc3cb5f89b5e08b0f3191993ce45f2f58fa05048d7c9e",
+    "timing_worker.py": "c63e737f585307c88b9a0c1e0ff040d50535c0edc2235aa6957b9bda0001cf81"
+  }
+}

@@ -35,7 +35,13 @@ s3litenet run          # (4 datasets x 9 models x 5 seeds) train, threshold, tes
 s3litenet efficiency   # parameters, MACs, sizes, INT8, batch-one latency on UNSW-NB15 checkpoints
 s3litenet report       # statistics, tables (results/tables), figures (results/figures)
 # or: s3litenet all
+
+s3litenet supplementary   # post-hoc analyses -> results/supplementary (not part of `all`; needs the stages above)
 ```
+
+The post-hoc timing, profiling and memory studies have their own scripts and launchers under `studies/`; see
+`studies/README.md`. A new timing session gives new absolute latencies, so compare paired contrasts, not
+microseconds.
 
 - **Committed configurations:** `configs/selected/` holds the selected hyperparameters used for the
   reported results. To reproduce the reported numbers without re-tuning, skip `tune`.
@@ -78,4 +84,12 @@ scheduling conditions.
 | `tune` | about 30 min, families in parallel; TabNet is the slowest |
 | `run` | about 45 min with 20 workers; the longest jobs are TabNet and MLPs on CIC-IDS2017 (10–12 min each) |
 | `efficiency` | about 5 min; keep the machine otherwise idle |
+| `supplementary` | about 2 min |
 | `report` | about 35 min, mostly the 2,000-resample bootstrap on CIC-IDS2017 |
+
+## Thread count and float32 rounding
+
+All scoring in `run`, `efficiency` and `supplementary` uses one intra-op thread. With more threads, the BLAS
+library can sum the matrix products in a different order. For the trained models this did not change the saved
+predictions, but it does change the last bits of the mask-folded S3LiteNet logits, and so the supplementary
+exceedance counts. The counts in `results/supplementary` were produced single-threaded.

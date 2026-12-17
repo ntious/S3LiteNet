@@ -1,0 +1,28 @@
+python 3.12.13 (CPython)
+os Windows 11 build 10.0.26300
+cpu Intel(R) Core(TM) i7-14700HX (hybrid P/E cores), 28 logical processors
+power balanced plan, AC power
+torch 2.6.0+cpu
+numpy 2.2.6
+pandas 2.2.3
+scipy 1.15.3
+sklearn 1.6.1
+matplotlib 3.10.1
+
+benchmark process (fresh, single-threaded):
+ATen/Parallel:
+	at::get_num_threads() : 1
+	at::get_num_interop_threads() : 1
+OpenMP 2019
+	omp_get_max_threads() : 1
+Intel(R) oneAPI Math Kernel Library Version 2025.0.1-Product Build 20241031 for Intel(R) 64 architecture applications
+	mkl_get_max_threads() : 1
+Intel(R) MKL-DNN v3.5.3 (Git Hash 66f0cb9eb66affd2da3bf5f8d897376f04aae6af)
+std::thread::hardware_concurrency() : 28
+Environment variables:
+	OMP_NUM_THREADS : 1
+	MKL_NUM_THREADS : 1
+ATen parallel backend: OpenMP
+input_rows_match_historical True
+
+repository: S3LiteNet at HEAD 2f07ae26a457dc0230a42dba413a6b4f753c65f2 (unmodified; inventory before/after identical)

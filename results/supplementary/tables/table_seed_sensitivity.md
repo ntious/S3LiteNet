@@ -1,0 +1,5 @@
+| Family    |   Contrasts |   95% CI excludes 0 |   Same sign in all seeds |   S3LiteNet better in 5/5 seeds |   Comparator better in 5/5 seeds |   Holm paired-t p < 0.05 |   Holm Wilcoxon p < 0.05 |   Smallest Wilcoxon p |
+|:----------|------------:|--------------------:|-------------------------:|--------------------------------:|---------------------------------:|-------------------------:|-------------------------:|----------------------:|
+| baselines |          80 |                  38 |                       36 |                               0 |                               36 |                       29 |                        0 |                0.0625 |
+| ablations |          32 |                   4 |                        2 |                               0 |                                2 |                        0 |                        0 |                0.0625 |
+| variant   |          16 |                  16 |                       15 |                               0 |                               15 |                       16 |                        0 |                0.0625 |

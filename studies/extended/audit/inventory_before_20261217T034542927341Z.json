@@ -1,0 +1,38 @@
+{
+  "run_id": "inventory_before_20261217T034542927341Z",
+  "tag": "before",
+  "files": 1284,
+  "total_bytes": 1217366329,
+  "sorted_relpath_hash_digest": "7beee56cf30542edbf6d3790ef74b43ff49e00d2e34aedaf1cf112fa71bd42c4",
+  "head": "2f07ae26a457dc0230a42dba413a6b4f753c65f2",
+  "branch": "main",
+  "porcelain_tracked_changes": "",
+  "untracked_not_ignored": "",
+  "environment": {
+    "python": "3.12.13",
+    "implementation": "CPython",
+    "os": "Windows 11 build 10.0.26300",
+    "machine": "AMD64",
+    "cpu_count_logical": 28,
+    "torch": "2.6.0+cpu",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "scikit_learn": "1.6.1",
+    "lightgbm": "4.6.0",
+    "pyarrow": "19.0.1",
+    "torch_parallel_backend": "OpenMP",
+    "dont_write_bytecode": true,
+    "env_threads": {
+      "OMP_NUM_THREADS": null,
+      "MKL_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "NUMEXPR_NUM_THREADS": null
+    }
+  },
+  "cpu_model": "Intel(R) Core(TM) i7-14700HX",
+  "scripts": {
+    "common.py": "1a5d86974487e6f222ebdec68f389a539f4870289c7446c61632ec7fd8c4d822",
+    "s0_inventory.py": "c505982a923b02aa4d8054db74002b48c1c81dc2163d1a22aaad949b7b2ca5d8"
+  }
+}

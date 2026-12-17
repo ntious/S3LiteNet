@@ -1,0 +1,19 @@
+{
+  "run_id": "s8_20261217T041811779719Z",
+  "selection": {
+    "s1": "s1_20261217T034654809045Z",
+    "s2": "s2_20261217T035008668596Z",
+    "s3": "s3_20261217T035016560554Z",
+    "ablation": "timing_ablation_20261217T035051257333Z",
+    "sweep": "timing_sweep_20261217T035138988383Z",
+    "profile": "s5_20261217T035924981202Z",
+    "memory": "memory_20261217T040051031735Z",
+    "memory_failed_attempt": "memory_20261217T040005290698Z",
+    "inventory_before": "inventory_before_20261217T034542927341Z",
+    "inventory_after": "inventory_after_20261217T041800013843Z"
+  },
+  "scripts": {
+    "common.py": "fcd424cd34756d743c653392ce7c69aba58401d011ba62861d162ef76e8267be",
+    "s8_analysis.py": "ad71e196c92ef802f4cf9d33042f79a7439ad6c162038fbcf1b423d3c030a523"
+  }
+}

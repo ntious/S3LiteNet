@@ -1,0 +1,456 @@
+{
+  "run_id": "memory_20261217T040051031735Z",
+  "page_bytes": 4096,
+  "order": [
+    {
+      "position": 0,
+      "model": "compact_mlp",
+      "seed": 13,
+      "replicate": 3
+    },
+    {
+      "position": 1,
+      "model": "blank",
+      "seed": 42,
+      "replicate": 1
+    },
+    {
+      "position": 2,
+      "model": "param_matched_mlp",
+      "seed": 87,
+      "replicate": 2
+    },
+    {
+      "position": 3,
+      "model": "mlp",
+      "seed": 42,
+      "replicate": 3
+    },
+    {
+      "position": 4,
+      "model": "param_matched_mlp",
+      "seed": 13,
+      "replicate": 3
+    },
+    {
+      "position": 5,
+      "model": "compact_mlp",
+      "seed": 42,
+      "replicate": 1
+    },
+    {
+      "position": 6,
+      "model": "param_matched_mlp",
+      "seed": 21,
+      "replicate": 2
+    },
+    {
+      "position": 7,
+      "model": "s3litenet",
+      "seed": 101,
+      "replicate": 2
+    },
+    {
+      "position": 8,
+      "model": "s3litenet",
+      "seed": 87,
+      "replicate": 2
+    },
+    {
+      "position": 9,
+      "model": "param_matched_mlp",
+      "seed": 87,
+      "replicate": 3
+    },
+    {
+      "position": 10,
+      "model": "blank",
+      "seed": 101,
+      "replicate": 1
+    },
+    {
+      "position": 11,
+      "model": "mlp",
+      "seed": 13,
+      "replicate": 3
+    },
+    {
+      "position": 12,
+      "model": "compact_mlp",
+      "seed": 42,
+      "replicate": 3
+    },
+    {
+      "position": 13,
+      "model": "blank",
+      "seed": 101,
+      "replicate": 2
+    },
+    {
+      "position": 14,
+      "model": "blank",
+      "seed": 13,
+      "replicate": 1
+    },
+    {
+      "position": 15,
+      "model": "compact_mlp",
+      "seed": 21,
+      "replicate": 1
+    },
+    {
+      "position": 16,
+      "model": "compact_mlp",
+      "seed": 87,
+      "replicate": 1
+    },
+    {
+      "position": 17,
+      "model": "mlp",
+      "seed": 101,
+      "replicate": 1
+    },
+    {
+      "position": 18,
+      "model": "blank",
+      "seed": 87,
+      "replicate": 3
+    },
+    {
+      "position": 19,
+      "model": "param_matched_mlp",
+      "seed": 13,
+      "replicate": 2
+    },
+    {
+      "position": 20,
+      "model": "compact_mlp",
+      "seed": 21,
+      "replicate": 2
+    },
+    {
+      "position": 21,
+      "model": "blank",
+      "seed": 13,
+      "replicate": 2
+    },
+    {
+      "position": 22,
+      "model": "mlp",
+      "seed": 21,
+      "replicate": 1
+    },
+    {
+      "position": 23,
+      "model": "param_matched_mlp",
+      "seed": 101,
+      "replicate": 2
+    },
+    {
+      "position": 24,
+      "model": "blank",
+      "seed": 101,
+      "replicate": 3
+    },
+    {
+      "position": 25,
+      "model": "param_matched_mlp",
+      "seed": 42,
+      "replicate": 3
+    },
+    {
+      "position": 26,
+      "model": "s3litenet",
+      "seed": 21,
+      "replicate": 1
+    },
+    {
+      "position": 27,
+      "model": "s3litenet",
+      "seed": 87,
+      "replicate": 3
+    },
+    {
+      "position": 28,
+      "model": "compact_mlp",
+      "seed": 87,
+      "replicate": 3
+    },
+    {
+      "position": 29,
+      "model": "mlp",
+      "seed": 42,
+      "replicate": 1
+    },
+    {
+      "position": 30,
+      "model": "blank",
+      "seed": 21,
+      "replicate": 2
+    },
+    {
+      "position": 31,
+      "model": "blank",
+      "seed": 42,
+      "replicate": 2
+    },
+    {
+      "position": 32,
+      "model": "blank",
+      "seed": 42,
+      "replicate": 3
+    },
+    {
+      "position": 33,
+      "model": "s3litenet",
+      "seed": 13,
+      "replicate": 3
+    },
+    {
+      "position": 34,
+      "model": "mlp",
+      "seed": 42,
+      "replicate": 2
+    },
+    {
+      "position": 35,
+      "model": "mlp",
+      "seed": 101,
+      "replicate": 2
+    },
+    {
+      "position": 36,
+      "model": "mlp",
+      "seed": 87,
+      "replicate": 3
+    },
+    {
+      "position": 37,
+      "model": "compact_mlp",
+      "seed": 13,
+      "replicate": 2
+    },
+    {
+      "position": 38,
+      "model": "compact_mlp",
+      "seed": 42,
+      "replicate": 2
+    },
+    {
+      "position": 39,
+      "model": "param_matched_mlp",
+      "seed": 21,
+      "replicate": 1
+    },
+    {
+      "position": 40,
+      "model": "param_matched_mlp",
+      "seed": 42,
+      "replicate": 2
+    },
+    {
+      "position": 41,
+      "model": "mlp",
+      "seed": 87,
+      "replicate": 2
+    },
+    {
+      "position": 42,
+      "model": "param_matched_mlp",
+      "seed": 21,
+      "replicate": 3
+    },
+    {
+      "position": 43,
+      "model": "s3litenet",
+      "seed": 87,
+      "replicate": 1
+    },
+    {
+      "position": 44,
+      "model": "compact_mlp",
+      "seed": 101,
+      "replicate": 1
+    },
+    {
+      "position": 45,
+      "model": "blank",
+      "seed": 13,
+      "replicate": 3
+    },
+    {
+      "position": 46,
+      "model": "s3litenet",
+      "seed": 42,
+      "replicate": 3
+    },
+    {
+      "position": 47,
+      "model": "mlp",
+      "seed": 13,
+      "replicate": 1
+    },
+    {
+      "position": 48,
+      "model": "blank",
+      "seed": 21,
+      "replicate": 3
+    },
+    {
+      "position": 49,
+      "model": "compact_mlp",
+      "seed": 101,
+      "replicate": 2
+    },
+    {
+      "position": 50,
+      "model": "mlp",
+      "seed": 13,
+      "replicate": 2
+    },
+    {
+      "position": 51,
+      "model": "mlp",
+      "seed": 21,
+      "replicate": 2
+    },
+    {
+      "position": 52,
+      "model": "s3litenet",
+      "seed": 13,
+      "replicate": 1
+    },
+    {
+      "position": 53,
+      "model": "compact_mlp",
+      "seed": 101,
+      "replicate": 3
+    },
+    {
+      "position": 54,
+      "model": "mlp",
+      "seed": 87,
+      "replicate": 1
+    },
+    {
+      "position": 55,
+      "model": "blank",
+      "seed": 87,
+      "replicate": 1
+    },
+    {
+      "position": 56,
+      "model": "s3litenet",
+      "seed": 42,
+      "replicate": 2
+    },
+    {
+      "position": 57,
+      "model": "param_matched_mlp",
+      "seed": 42,
+      "replicate": 1
+    },
+    {
+      "position": 58,
+      "model": "s3litenet",
+      "seed": 13,
+      "replicate": 2
+    },
+    {
+      "position": 59,
+      "model": "param_matched_mlp",
+      "seed": 101,
+      "replicate": 1
+    },
+    {
+      "position": 60,
+      "model": "compact_mlp",
+      "seed": 21,
+      "replicate": 3
+    },
+    {
+      "position": 61,
+      "model": "compact_mlp",
+      "seed": 87,
+      "replicate": 2
+    },
+    {
+      "position": 62,
+      "model": "mlp",
+      "seed": 101,
+      "replicate": 3
+    },
+    {
+      "position": 63,
+      "model": "blank",
+      "seed": 87,
+      "replicate": 2
+    },
+    {
+      "position": 64,
+      "model": "param_matched_mlp",
+      "seed": 13,
+      "replicate": 1
+    },
+    {
+      "position": 65,
+      "model": "s3litenet",
+      "seed": 21,
+      "replicate": 2
+    },
+    {
+      "position": 66,
+      "model": "param_matched_mlp",
+      "seed": 87,
+      "replicate": 1
+    },
+    {
+      "position": 67,
+      "model": "s3litenet",
+      "seed": 42,
+      "replicate": 1
+    },
+    {
+      "position": 68,
+      "model": "compact_mlp",
+      "seed": 13,
+      "replicate": 1
+    },
+    {
+      "position": 69,
+      "model": "param_matched_mlp",
+      "seed": 101,
+      "replicate": 3
+    },
+    {
+      "position": 70,
+      "model": "s3litenet",
+      "seed": 21,
+      "replicate": 3
+    },
+    {
+      "position": 71,
+      "model": "mlp",
+      "seed": 21,
+      "replicate": 3
+    },
+    {
+      "position": 72,
+      "model": "s3litenet",
+      "seed": 101,
+      "replicate": 1
+    },
+    {
+      "position": 73,
+      "model": "blank",
+      "seed": 21,
+      "replicate": 1
+    },
+    {
+      "position": 74,
+      "model": "s3litenet",
+      "seed": 101,
+      "replicate": 3
+    }
+  ]
+}

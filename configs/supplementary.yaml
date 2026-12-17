@@ -1,0 +1,21 @@
+# Supplementary post-hoc analyses run by `s3litenet supplementary` (see docs/METHODS.md, "Supplementary analyses").
+#
+# These analyses were specified after the primary results were known. They re-use the trained checkpoints and
+# saved predictions; nothing is retrained or re-tuned, and the published tables in results/tables are not touched.
+# Outputs go to results/supplementary/.
+
+seed_sensitivity:
+  metrics: [auroc, auprc, f1, brier]          # brier: lower is better; all others higher is better
+  families:                                    # Holm correction within dataset x family, as in results/tables
+    baselines: [mlp, compact_mlp, param_matched_mlp, tabnet, lightgbm]
+    ablations: [s3litenet_no_asb, s3litenet_no_ssa]
+    variant: [s3litenet_plus]
+
+overlap:
+  metrics: [auroc, auprc, f1, brier]
+
+folding:
+  allclose_probabilities: {atol: 1.0e-6, rtol: 1.0e-5}
+  allclose_logits: {atol: 1.0e-5, rtol: 1.0e-5}
+  exceedance_thresholds: [1.0e-7, 1.0e-6, 1.0e-5, 1.0e-4]
+
