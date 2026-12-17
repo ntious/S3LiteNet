@@ -7,6 +7,9 @@ Stages, in order:
     efficiency   parameters, MACs, state-dict size, INT8 check and batch-one latency (UNSW-NB15)
     report       statistics, tables and figures -> results/tables, results/figures
     all          everything above in order
+
+    supplementary  post-hoc analyses (seed sensitivity, train/test overlap, mask-folding agreement)
+                   -> results/supplementary; read-only over everything above and not part of `all`
 """
 from __future__ import annotations
 
@@ -103,9 +106,15 @@ def cmd_report(a) -> None:
     report.build()
 
 
+def cmd_supplementary(a) -> None:
+    from . import supplementary
+
+    supplementary.build(tuple(a.only) if a.only else supplementary.PARTS)
+
+
 def main(argv: list[str] | None = None) -> None:
     p = argparse.ArgumentParser(prog="s3litenet", description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
-    p.add_argument("stage", choices=("prepare", "tune", "run", "efficiency", "report", "all"))
+    p.add_argument("stage", choices=("prepare", "tune", "run", "efficiency", "report", "all", "supplementary"))
     p.add_argument("--datasets", nargs="+", default=list(DATASETS), choices=DATASETS)
     p.add_argument("--models", nargs="+", default=None)
     p.add_argument("--seeds", nargs="+", type=int, default=list(SEEDS))
@@ -113,8 +122,13 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--trials", type=int, default=None, help="override n_trials (smoke tests only)")
     p.add_argument("--latency-dataset", default="unsw_nb15")
     p.add_argument("--rounds", type=int, default=10)
+    p.add_argument("--only", nargs="+", default=None, choices=("seed_sensitivity", "overlap", "folding"),
+                   help="supplementary stage only: run just these parts")
     a = p.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s", stream=sys.stdout)
+    if a.stage == "supplementary":  # records its own environment; never rewrites published results
+        cmd_supplementary(a)
+        return
     write_json(RESULTS_DIR / "environment.json", environment())
 
     stages = ("prepare", "tune", "run", "efficiency", "report") if a.stage == "all" else (a.stage,)

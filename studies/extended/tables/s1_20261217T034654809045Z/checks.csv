@@ -1,0 +1,91 @@
+check_id,status,expected,observed,explanation
+data_sha256_unsw_nb15_train,PASS,manifest sha256,match,processed split file hash
+data_rows_unsw_nb15_train,PASS,97495/41520,97495/41520,row count / positives vs manifest
+data_columns_unsw_nb15_train,PASS,"manifest feature order, 12 columns",12 columns,feature order matches manifest selected_features
+data_finite_unsw_nb15_train,PASS,"finite inputs, labels in {0,1}",nonfinite=0,no missing values
+data_dtype_unsw_nb15_train,PASS,float32,float32,stored processed dtype
+data_sha256_unsw_nb15_val,PASS,manifest sha256,match,processed split file hash
+data_rows_unsw_nb15_val,PASS,13928/5932,13928/5932,row count / positives vs manifest
+data_columns_unsw_nb15_val,PASS,"manifest feature order, 12 columns",12 columns,feature order matches manifest selected_features
+data_finite_unsw_nb15_val,PASS,"finite inputs, labels in {0,1}",nonfinite=0,no missing values
+data_dtype_unsw_nb15_val,PASS,float32,float32,stored processed dtype
+data_sha256_unsw_nb15_test,PASS,manifest sha256,match,processed split file hash
+data_rows_unsw_nb15_test,PASS,27857/11863,27857/11863,row count / positives vs manifest
+data_columns_unsw_nb15_test,PASS,"manifest feature order, 12 columns",12 columns,feature order matches manifest selected_features
+data_finite_unsw_nb15_test,PASS,"finite inputs, labels in {0,1}",nonfinite=0,no missing values
+data_dtype_unsw_nb15_test,PASS,float32,float32,stored processed dtype
+data_sha256_nsl_kdd_train,PASS,manifest sha256,match,processed split file hash
+data_rows_nsl_kdd_train,PASS,103521/49644,103521/49644,row count / positives vs manifest
+data_columns_nsl_kdd_train,PASS,"manifest feature order, 12 columns",12 columns,feature order matches manifest selected_features
+data_finite_nsl_kdd_train,PASS,"finite inputs, labels in {0,1}",nonfinite=0,no missing values
+data_dtype_nsl_kdd_train,PASS,float32,float32,stored processed dtype
+data_sha256_nsl_kdd_val,PASS,manifest sha256,match,processed split file hash
+data_rows_nsl_kdd_val,PASS,14789/7092,14789/7092,row count / positives vs manifest
+data_columns_nsl_kdd_val,PASS,"manifest feature order, 12 columns",12 columns,feature order matches manifest selected_features
+data_finite_nsl_kdd_val,PASS,"finite inputs, labels in {0,1}",nonfinite=0,no missing values
+data_dtype_nsl_kdd_val,PASS,float32,float32,stored processed dtype
+data_sha256_nsl_kdd_test,PASS,manifest sha256,match,processed split file hash
+data_rows_nsl_kdd_test,PASS,29578/14185,29578/14185,row count / positives vs manifest
+data_columns_nsl_kdd_test,PASS,"manifest feature order, 12 columns",12 columns,feature order matches manifest selected_features
+data_finite_nsl_kdd_test,PASS,"finite inputs, labels in {0,1}",nonfinite=0,no missing values
+data_dtype_nsl_kdd_test,PASS,float32,float32,stored processed dtype
+data_sha256_cic_ids2017_train,PASS,manifest sha256,match,processed split file hash
+data_rows_cic_ids2017_train,PASS,1563774/235553,1563774/235553,row count / positives vs manifest
+data_columns_cic_ids2017_train,PASS,"manifest feature order, 12 columns",12 columns,feature order matches manifest selected_features
+data_finite_cic_ids2017_train,PASS,"finite inputs, labels in {0,1}",nonfinite=0,no missing values
+data_dtype_cic_ids2017_train,PASS,float32,float32,stored processed dtype
+data_sha256_cic_ids2017_val,PASS,manifest sha256,match,processed split file hash
+data_rows_cic_ids2017_val,PASS,223396/33651,223396/33651,row count / positives vs manifest
+data_columns_cic_ids2017_val,PASS,"manifest feature order, 12 columns",12 columns,feature order matches manifest selected_features
+data_finite_cic_ids2017_val,PASS,"finite inputs, labels in {0,1}",nonfinite=0,no missing values
+data_dtype_cic_ids2017_val,PASS,float32,float32,stored processed dtype
+data_sha256_cic_ids2017_test,PASS,manifest sha256,match,processed split file hash
+data_rows_cic_ids2017_test,PASS,446793/67301,446793/67301,row count / positives vs manifest
+data_columns_cic_ids2017_test,PASS,"manifest feature order, 12 columns",12 columns,feature order matches manifest selected_features
+data_finite_cic_ids2017_test,PASS,"finite inputs, labels in {0,1}",nonfinite=0,no missing values
+data_dtype_cic_ids2017_test,PASS,float32,float32,stored processed dtype
+data_sha256_ton_iot_train,PASS,manifest sha256,match,processed split file hash
+data_rows_ton_iot_train,PASS,65612/48868,65612/48868,row count / positives vs manifest
+data_columns_ton_iot_train,PASS,"manifest feature order, 12 columns",12 columns,feature order matches manifest selected_features
+data_finite_ton_iot_train,PASS,"finite inputs, labels in {0,1}",nonfinite=0,no missing values
+data_dtype_ton_iot_train,PASS,float32,float32,stored processed dtype
+data_sha256_ton_iot_val,PASS,manifest sha256,match,processed split file hash
+data_rows_ton_iot_val,PASS,9373/6981,9373/6981,row count / positives vs manifest
+data_columns_ton_iot_val,PASS,"manifest feature order, 12 columns",12 columns,feature order matches manifest selected_features
+data_finite_ton_iot_val,PASS,"finite inputs, labels in {0,1}",nonfinite=0,no missing values
+data_dtype_ton_iot_val,PASS,float32,float32,stored processed dtype
+data_sha256_ton_iot_test,PASS,manifest sha256,match,processed split file hash
+data_rows_ton_iot_test,PASS,18747/13963,18747/13963,row count / positives vs manifest
+data_columns_ton_iot_test,PASS,"manifest feature order, 12 columns",12 columns,feature order matches manifest selected_features
+data_finite_ton_iot_test,PASS,"finite inputs, labels in {0,1}",nonfinite=0,no missing values
+data_dtype_ton_iot_test,PASS,float32,float32,stored processed dtype
+all_runs_unique_keys,PASS,180,"180 rows, unique=True",unique dataset/model/seed keys in all_runs.csv
+all_runs_finite,PASS,finite,finite,metric and threshold values finite
+recon_labels_val_equal,PASS,180,180,saved y_val equals processed validation labels in order
+recon_labels_test_equal,PASS,180,180,saved y_test equals processed test labels in order
+recon_pred_finite_in_01,PASS,180,180,"saved probabilities finite and within [0,1]"
+recon_hp_matches_selected,PASS,180,180,per-run hyperparameters equal configs/selected (ablations: s3litenet)
+recon_features_match,PASS,180,180,per-run feature list equals manifest
+recon_threshold_equal,PASS,180,180,recomputed validation-F1 threshold equals saved threshold
+recon_threshold_all_runs_equal,PASS,180,180,all_runs.csv threshold equals metrics.json
+recon_param_count_ok,PASS,180,180,trainable parameter count of restored model equals metrics.json
+recon_max_abs_metric_diff_vs_metrics_json,PASS,<= 1e-08,0.000e+00,recomputed test metrics vs metrics.json
+recon_max_abs_metric_diff_vs_all_runs_csv,PASS,<= 1e-08,1.110e-16,recomputed test metrics vs all_runs.csv
+rescore_prob_deviation,PASS,no run above 1e-5,0 runs above 1e-5; max test 0.000e+00; max val 0.000e+00,independent checkpoint scoring vs saved probabilities (alignment)
+rescore_classification_flips,PASS,0,0,classification changes at saved threshold after rescoring
+historical_s3l_auroc_unsw_nb15,PASS,0.9211,0.9211139986,S3LiteNet five-seed mean AUROC (4 dp)
+historical_s3l_auroc_nsl_kdd,PASS,0.9838,0.9838328314,S3LiteNet five-seed mean AUROC (4 dp)
+historical_s3l_auroc_cic_ids2017,PASS,0.9887,0.9887245091,S3LiteNet five-seed mean AUROC (4 dp)
+historical_s3l_auroc_ton_iot,PASS,0.9645,0.9644532450,S3LiteNet five-seed mean AUROC (4 dp)
+holm_independent_vs_repo,PASS,identical,identical,independent Holm vs repository stats.holm
+loo_mean_recovery,PASS,< 1e-12,6.94e-18,average of five leave-one-seed-out means recovers the full mean
+paired_rows,PASS,128,128,4 datasets x 8 comparators x 4 metrics
+paired_rows_matched_historical,PASS,128,128,rows matched to historical paired tables
+paired_vs_historical_mean_diff,PASS,<= 1e-8,9.931e-17,recomputed mean_diff vs historical table
+paired_vs_historical_sd_diff,PASS,<= 1e-8,9.888e-17,recomputed sd_diff vs historical table
+paired_vs_historical_t_p,PASS,<= 1e-8,1.110e-16,recomputed t_p vs historical table
+paired_vs_historical_wilcoxon_p,PASS,<= 1e-8,0.000e+00,recomputed wilcoxon_p vs historical table
+paired_vs_historical_t_p_holm,PASS,<= 1e-8,9.812e-17,recomputed t_p_holm vs historical table
+paired_vs_historical_wilcoxon_p_holm,PASS,<= 1e-8,0.000e+00,recomputed wilcoxon_p_holm vs historical table
+paired_ci_vs_historical,PASS,<= 1e-8,6.986e-14,unadjusted t interval (2.7764451052 vs scipy t.ppf)
+min_exact_wilcoxon,PASS,0.0625,0.0625,smallest two-sided p attainable with five pairs

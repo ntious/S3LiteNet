@@ -1,0 +1,13 @@
+dataset,split,negative_zero_entries
+unsw_nb15,train,0
+unsw_nb15,val,0
+unsw_nb15,test,0
+nsl_kdd,train,0
+nsl_kdd,val,0
+nsl_kdd,test,0
+cic_ids2017,train,0
+cic_ids2017,val,0
+cic_ids2017,test,0
+ton_iot,train,0
+ton_iot,val,0
+ton_iot,test,0

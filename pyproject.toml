@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "s3litenet"
-version = "1.0.0"
+version = "1.1.0"
 description = "S3LiteNet: a 313-parameter network-flow anomaly classifier, with a fully reproducible evaluation pipeline."
 readme = "README.md"
 requires-python = ">=3.10,<3.13"

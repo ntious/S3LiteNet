@@ -1,0 +1,30 @@
+check_id,status,expected,observed,explanation
+overlap_hash_vs_bytes_unsw_nb15,PASS,0,0,row-wise membership: 48-byte keys vs hash_pandas_object
+overlap_vs_repo_novel_mask_unsw_nb15,PASS,0,0,unseen mask vs repository report.novel_test_mask
+overlap_vs_manifest_unsw_nb15,PASS,0.050831029903,0.050831029903,overlap share vs manifest
+overlap_hash_vs_bytes_nsl_kdd,PASS,0,0,row-wise membership: 48-byte keys vs hash_pandas_object
+overlap_vs_repo_novel_mask_nsl_kdd,PASS,0,0,unseen mask vs repository report.novel_test_mask
+overlap_vs_manifest_nsl_kdd,PASS,0.240854689296,0.240854689296,overlap share vs manifest
+overlap_hash_vs_bytes_cic_ids2017,PASS,0,0,row-wise membership: 48-byte keys vs hash_pandas_object
+overlap_vs_repo_novel_mask_cic_ids2017,PASS,0,0,unseen mask vs repository report.novel_test_mask
+overlap_vs_manifest_cic_ids2017,PASS,0.283909998590,0.283909998590,overlap share vs manifest
+overlap_hash_vs_bytes_ton_iot,PASS,0,0,row-wise membership: 48-byte keys vs hash_pandas_object
+overlap_vs_repo_novel_mask_ton_iot,PASS,0,0,unseen mask vs repository report.novel_test_mask
+overlap_vs_manifest_ton_iot,PASS,0.888995572625,0.888995572625,overlap share vs manifest
+subsets_rows,PASS,1440,1440,180 runs x 8 populations
+unseen_equals_freq0,PASS,identical,identical,unseen population reconciles with training-frequency bin 0
+novel_rows_matched,PASS,180,180 matched of 180,historical unseen rows matched
+novel_counts,PASS,equal,0,unseen row counts vs historical
+novel_auroc_vs_historical,PASS,<= 1e-8,1.110e-16,unseen-subset auroc vs novel_test_subset_per_run.csv
+novel_auprc_vs_historical,PASS,<= 1e-8,1.110e-16,unseen-subset auprc vs novel_test_subset_per_run.csv
+novel_f1_vs_historical,PASS,<= 1e-8,1.110e-16,unseen-subset f1 vs novel_test_subset_per_run.csv
+novel_brier_vs_historical,PASS,<= 1e-8,9.714e-17,unseen-subset brier vs novel_test_subset_per_run.csv
+brier_row_weighted_reconstruction,PASS,< 1e-12,4.163e-17,full Brier = row-weighted overlap + unseen Brier
+population_partition_rows,PASS,overlap + unseen = full,True,partition reconciles for every run
+historical_overlap_pct_unsw_nb15,PASS,5.08,5.083103,overlap percentage (2 dp)
+historical_overlap_pct_nsl_kdd,PASS,24.09,24.085469,overlap percentage (2 dp)
+historical_overlap_pct_cic_ids2017,PASS,28.39,28.391000,overlap percentage (2 dp)
+historical_overlap_pct_ton_iot,PASS,88.9,88.899557,overlap percentage (2 dp)
+historical_ton_unseen,PASS,"2081/18747, 1799 positives","2081/18747, 1799 positives",TON-IoT unseen rows
+historical_ton_full_positives,PASS,13963,13963,TON-IoT full-test positives
+historical_ton_unseen_auroc,PASS,0.8632,0.8632390335,S3LiteNet TON-IoT unseen AUROC (4 dp)

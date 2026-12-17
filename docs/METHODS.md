@@ -115,3 +115,56 @@ Seeds 13, 21, 42, 87 and 101 are used for every model and dataset.
   - thresholded-mask evaluation, with τ and the decision threshold both chosen on validation data;
   - metrics on test rows whose feature vector does not occur in training;
   - dynamic INT8 quantisation of the linear layers.
+
+## Supplementary analyses (post hoc)
+
+`s3litenet supplementary` (`supplementary.py`, settings frozen in `configs/supplementary.yaml`) runs three analyses
+that were specified after the primary results were known. They read the committed checkpoints, saved metrics and
+processed data, retrain nothing, and write only to `results/supplementary/`. The published tables are not changed.
+
+- **Seed sensitivity** (`--only seed_sensitivity`):
+  - covers every paired contrast in `results/tables` (S3LiteNet − comparator for the baselines, ablations and
+    variant), with Holm correction within dataset × family as in the published tables;
+  - reports how many of the five seeds favour S3LiteNet and whether the sign is the same in all five;
+  - also reports whether the t-based 95% CI excludes zero, and the paired-t and exact Wilcoxon p-values. With five
+    seeds the exact Wilcoxon p cannot fall below 0.0625, so no Wilcoxon result can reach 0.05.
+- **Train/test feature-vector overlap** (`--only overlap`):
+  - exact overlap is found by comparing the raw bytes of each float32 12-feature row, and is checked against
+    `report.novel_test_mask`;
+  - for overlapping test rows, it counts rows whose vector carries both labels in training, and rows whose
+    training occurrences carry only the opposite label;
+  - it gives five-seed metrics on full, overlapping and unseen test rows for every model;
+  - only aggregate counts are written; no keys or row identifiers.
+- **Mask folding** (`--only folding`, `models/folding.py`):
+  - `fold()` rewrites each trained S3LiteNet as W′ = diag(σ(α))W, b′ = diag(σ(α))b, with no mask at run time:
+    313 → 295 stored coefficients, dense linear MACs unchanged at 222. This is an inference-only algebraic rewrite,
+    not a new or pruned model.
+  - `precompute()` is a diagnostic that stores σ(α) but still multiplies by it.
+  - For every checkpoint, the analysis reports:
+    - structural checks;
+    - logit and probability differences and exceedance counts;
+    - `allclose` at the frozen tolerances;
+    - changed decisions at the saved threshold;
+    - metric differences on the full and unseen test rows;
+    - a float64 check of the identity.
+  - Scoring is single-threaded, as in `run`: multi-threaded BLAS changes the float32 rounding of the folded
+    logits and hence the exceedance counts.
+### Post-hoc timing and resource studies (`studies/`)
+
+The timing, profiling and memory analyses reported as supplementary are kept with their scripts, frozen protocols,
+per-round data and reports in `studies/` (see `studies/README.md`):
+
+- `studies/extended/`:
+  - rescoring of all 180 fits;
+  - leave-one-seed-out sensitivity;
+  - Pareto fronts;
+  - operator profiling;
+  - the ablation timing session;
+  - the batch-size × thread-count sweep (Fig. 8);
+  - process memory.
+- `studies/mask_folding/`:
+  - the batch-one folding timing session;
+  - the paired savings and the gap to the MLPs.
+
+Each timing session interleaves its arms within (seed, round) blocks and is analysed as paired within-block
+contrasts. Absolute microseconds are therefore comparable only within one session.

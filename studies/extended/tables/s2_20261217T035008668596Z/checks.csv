@@ -1,0 +1,18 @@
+check_id,status,expected,observed,explanation
+costs_constant_across_seeds,PASS,1,1,max distinct values of a cost across the five seeds
+costs_rows,PASS,100,100,5 primary neural models x 4 datasets x 5 seeds
+checkpoint_file_vs_serialized,INFO,recorded separately,100/100 rows differ in size; max |file - in-memory| = 369 bytes,checkpoint archive on disk vs in-memory torch.save(state_dict) (repository convention); not equated
+historical_macs_s3litenet,PASS,222,[np.int64(222)],dense linear MACs at batch one
+historical_macs_compact_mlp,PASS,248,[np.int64(248)],dense linear MACs at batch one
+historical_macs_param_matched_mlp,PASS,328,[np.int64(328)],dense linear MACs at batch one
+historical_macs_mlp,PASS,1808,[np.int64(1808)],dense linear MACs at batch one
+historical_static_parameters,PASS,25 matches,25 matches,UNSW-NB15 parameters vs historical static_and_quantisation.csv
+historical_static_dense_macs,PASS,25 matches,25 matches,UNSW-NB15 dense_macs vs historical static_and_quantisation.csv
+historical_static_serialized_bytes,PASS,25 matches,25 matches,UNSW-NB15 serialized_bytes vs historical static_and_quantisation.csv
+historical_latency_rows,PASS,250,250,historical primary rounds for five neural models
+historical_latency_s3litenet,PASS,49.9,49.901000,mean of 50 historical round medians (1 dp)
+historical_latency_compact_mlp,PASS,25.1,25.132000,mean of 50 historical round medians (1 dp)
+historical_latency_param_matched_mlp,PASS,25.4,25.363000,mean of 50 historical round medians (1 dp)
+historical_latency_mlp,PASS,25.5,25.470000,mean of 50 historical round medians (1 dp)
+raw_vs_parameter_fronts,PASS,identical membership,identical,"raw float32 bytes = 4P, so frontiers must agree"
+fronts_rows,PASS,380,380,eligible model x dataset x metric x view rows

@@ -1,0 +1,159 @@
+check_id,status,expected,observed,explanation
+s1.data_sha256_unsw_nb15_train,PASS,manifest sha256,match,processed split file hash
+s1.data_rows_unsw_nb15_train,PASS,97495/41520,97495/41520,row count / positives vs manifest
+s1.data_columns_unsw_nb15_train,PASS,"manifest feature order, 12 columns",12 columns,feature order matches manifest selected_features
+s1.data_finite_unsw_nb15_train,PASS,"finite inputs, labels in {0,1}",nonfinite=0,no missing values
+s1.data_dtype_unsw_nb15_train,PASS,float32,float32,stored processed dtype
+s1.data_sha256_unsw_nb15_val,PASS,manifest sha256,match,processed split file hash
+s1.data_rows_unsw_nb15_val,PASS,13928/5932,13928/5932,row count / positives vs manifest
+s1.data_columns_unsw_nb15_val,PASS,"manifest feature order, 12 columns",12 columns,feature order matches manifest selected_features
+s1.data_finite_unsw_nb15_val,PASS,"finite inputs, labels in {0,1}",nonfinite=0,no missing values
+s1.data_dtype_unsw_nb15_val,PASS,float32,float32,stored processed dtype
+s1.data_sha256_unsw_nb15_test,PASS,manifest sha256,match,processed split file hash
+s1.data_rows_unsw_nb15_test,PASS,27857/11863,27857/11863,row count / positives vs manifest
+s1.data_columns_unsw_nb15_test,PASS,"manifest feature order, 12 columns",12 columns,feature order matches manifest selected_features
+s1.data_finite_unsw_nb15_test,PASS,"finite inputs, labels in {0,1}",nonfinite=0,no missing values
+s1.data_dtype_unsw_nb15_test,PASS,float32,float32,stored processed dtype
+s1.data_sha256_nsl_kdd_train,PASS,manifest sha256,match,processed split file hash
+s1.data_rows_nsl_kdd_train,PASS,103521/49644,103521/49644,row count / positives vs manifest
+s1.data_columns_nsl_kdd_train,PASS,"manifest feature order, 12 columns",12 columns,feature order matches manifest selected_features
+s1.data_finite_nsl_kdd_train,PASS,"finite inputs, labels in {0,1}",nonfinite=0,no missing values
+s1.data_dtype_nsl_kdd_train,PASS,float32,float32,stored processed dtype
+s1.data_sha256_nsl_kdd_val,PASS,manifest sha256,match,processed split file hash
+s1.data_rows_nsl_kdd_val,PASS,14789/7092,14789/7092,row count / positives vs manifest
+s1.data_columns_nsl_kdd_val,PASS,"manifest feature order, 12 columns",12 columns,feature order matches manifest selected_features
+s1.data_finite_nsl_kdd_val,PASS,"finite inputs, labels in {0,1}",nonfinite=0,no missing values
+s1.data_dtype_nsl_kdd_val,PASS,float32,float32,stored processed dtype
+s1.data_sha256_nsl_kdd_test,PASS,manifest sha256,match,processed split file hash
+s1.data_rows_nsl_kdd_test,PASS,29578/14185,29578/14185,row count / positives vs manifest
+s1.data_columns_nsl_kdd_test,PASS,"manifest feature order, 12 columns",12 columns,feature order matches manifest selected_features
+s1.data_finite_nsl_kdd_test,PASS,"finite inputs, labels in {0,1}",nonfinite=0,no missing values
+s1.data_dtype_nsl_kdd_test,PASS,float32,float32,stored processed dtype
+s1.data_sha256_cic_ids2017_train,PASS,manifest sha256,match,processed split file hash
+s1.data_rows_cic_ids2017_train,PASS,1563774/235553,1563774/235553,row count / positives vs manifest
+s1.data_columns_cic_ids2017_train,PASS,"manifest feature order, 12 columns",12 columns,feature order matches manifest selected_features
+s1.data_finite_cic_ids2017_train,PASS,"finite inputs, labels in {0,1}",nonfinite=0,no missing values
+s1.data_dtype_cic_ids2017_train,PASS,float32,float32,stored processed dtype
+s1.data_sha256_cic_ids2017_val,PASS,manifest sha256,match,processed split file hash
+s1.data_rows_cic_ids2017_val,PASS,223396/33651,223396/33651,row count / positives vs manifest
+s1.data_columns_cic_ids2017_val,PASS,"manifest feature order, 12 columns",12 columns,feature order matches manifest selected_features
+s1.data_finite_cic_ids2017_val,PASS,"finite inputs, labels in {0,1}",nonfinite=0,no missing values
+s1.data_dtype_cic_ids2017_val,PASS,float32,float32,stored processed dtype
+s1.data_sha256_cic_ids2017_test,PASS,manifest sha256,match,processed split file hash
+s1.data_rows_cic_ids2017_test,PASS,446793/67301,446793/67301,row count / positives vs manifest
+s1.data_columns_cic_ids2017_test,PASS,"manifest feature order, 12 columns",12 columns,feature order matches manifest selected_features
+s1.data_finite_cic_ids2017_test,PASS,"finite inputs, labels in {0,1}",nonfinite=0,no missing values
+s1.data_dtype_cic_ids2017_test,PASS,float32,float32,stored processed dtype
+s1.data_sha256_ton_iot_train,PASS,manifest sha256,match,processed split file hash
+s1.data_rows_ton_iot_train,PASS,65612/48868,65612/48868,row count / positives vs manifest
+s1.data_columns_ton_iot_train,PASS,"manifest feature order, 12 columns",12 columns,feature order matches manifest selected_features
+s1.data_finite_ton_iot_train,PASS,"finite inputs, labels in {0,1}",nonfinite=0,no missing values
+s1.data_dtype_ton_iot_train,PASS,float32,float32,stored processed dtype
+s1.data_sha256_ton_iot_val,PASS,manifest sha256,match,processed split file hash
+s1.data_rows_ton_iot_val,PASS,9373/6981,9373/6981,row count / positives vs manifest
+s1.data_columns_ton_iot_val,PASS,"manifest feature order, 12 columns",12 columns,feature order matches manifest selected_features
+s1.data_finite_ton_iot_val,PASS,"finite inputs, labels in {0,1}",nonfinite=0,no missing values
+s1.data_dtype_ton_iot_val,PASS,float32,float32,stored processed dtype
+s1.data_sha256_ton_iot_test,PASS,manifest sha256,match,processed split file hash
+s1.data_rows_ton_iot_test,PASS,18747/13963,18747/13963,row count / positives vs manifest
+s1.data_columns_ton_iot_test,PASS,"manifest feature order, 12 columns",12 columns,feature order matches manifest selected_features
+s1.data_finite_ton_iot_test,PASS,"finite inputs, labels in {0,1}",nonfinite=0,no missing values
+s1.data_dtype_ton_iot_test,PASS,float32,float32,stored processed dtype
+s1.all_runs_unique_keys,PASS,180,"180 rows, unique=True",unique dataset/model/seed keys in all_runs.csv
+s1.all_runs_finite,PASS,finite,finite,metric and threshold values finite
+s1.recon_labels_val_equal,PASS,180,180,saved y_val equals processed validation labels in order
+s1.recon_labels_test_equal,PASS,180,180,saved y_test equals processed test labels in order
+s1.recon_pred_finite_in_01,PASS,180,180,"saved probabilities finite and within [0,1]"
+s1.recon_hp_matches_selected,PASS,180,180,per-run hyperparameters equal configs/selected (ablations: s3litenet)
+s1.recon_features_match,PASS,180,180,per-run feature list equals manifest
+s1.recon_threshold_equal,PASS,180,180,recomputed validation-F1 threshold equals saved threshold
+s1.recon_threshold_all_runs_equal,PASS,180,180,all_runs.csv threshold equals metrics.json
+s1.recon_param_count_ok,PASS,180,180,trainable parameter count of restored model equals metrics.json
+s1.recon_max_abs_metric_diff_vs_metrics_json,PASS,<= 1e-08,0.000e+00,recomputed test metrics vs metrics.json
+s1.recon_max_abs_metric_diff_vs_all_runs_csv,PASS,<= 1e-08,1.110e-16,recomputed test metrics vs all_runs.csv
+s1.rescore_prob_deviation,PASS,no run above 1e-5,0 runs above 1e-5; max test 0.000e+00; max val 0.000e+00,independent checkpoint scoring vs saved probabilities (alignment)
+s1.rescore_classification_flips,PASS,0,0,classification changes at saved threshold after rescoring
+s1.historical_s3l_auroc_unsw_nb15,PASS,0.9211,0.9211139986,S3LiteNet five-seed mean AUROC (4 dp)
+s1.historical_s3l_auroc_nsl_kdd,PASS,0.9838,0.9838328314,S3LiteNet five-seed mean AUROC (4 dp)
+s1.historical_s3l_auroc_cic_ids2017,PASS,0.9887,0.9887245091,S3LiteNet five-seed mean AUROC (4 dp)
+s1.historical_s3l_auroc_ton_iot,PASS,0.9645,0.9644532450,S3LiteNet five-seed mean AUROC (4 dp)
+s1.holm_independent_vs_repo,PASS,identical,identical,independent Holm vs repository stats.holm
+s1.loo_mean_recovery,PASS,< 1e-12,6.94e-18,average of five leave-one-seed-out means recovers the full mean
+s1.paired_rows,PASS,128,128,4 datasets x 8 comparators x 4 metrics
+s1.paired_rows_matched_historical,PASS,128,128,rows matched to historical paired tables
+s1.paired_vs_historical_mean_diff,PASS,<= 1e-8,9.931e-17,recomputed mean_diff vs historical table
+s1.paired_vs_historical_sd_diff,PASS,<= 1e-8,9.888e-17,recomputed sd_diff vs historical table
+s1.paired_vs_historical_t_p,PASS,<= 1e-8,1.110e-16,recomputed t_p vs historical table
+s1.paired_vs_historical_wilcoxon_p,PASS,<= 1e-8,0.000e+00,recomputed wilcoxon_p vs historical table
+s1.paired_vs_historical_t_p_holm,PASS,<= 1e-8,9.812e-17,recomputed t_p_holm vs historical table
+s1.paired_vs_historical_wilcoxon_p_holm,PASS,<= 1e-8,0.000e+00,recomputed wilcoxon_p_holm vs historical table
+s1.paired_ci_vs_historical,PASS,<= 1e-8,6.986e-14,unadjusted t interval (2.7764451052 vs scipy t.ppf)
+s1.min_exact_wilcoxon,PASS,0.0625,0.0625,smallest two-sided p attainable with five pairs
+s2.costs_constant_across_seeds,PASS,1,1,max distinct values of a cost across the five seeds
+s2.costs_rows,PASS,100,100,5 primary neural models x 4 datasets x 5 seeds
+s2.checkpoint_file_vs_serialized,INFO,recorded separately,100/100 rows differ in size; max |file - in-memory| = 369 bytes,checkpoint archive on disk vs in-memory torch.save(state_dict) (repository convention); not equated
+s2.historical_macs_s3litenet,PASS,222,[np.int64(222)],dense linear MACs at batch one
+s2.historical_macs_compact_mlp,PASS,248,[np.int64(248)],dense linear MACs at batch one
+s2.historical_macs_param_matched_mlp,PASS,328,[np.int64(328)],dense linear MACs at batch one
+s2.historical_macs_mlp,PASS,1808,[np.int64(1808)],dense linear MACs at batch one
+s2.historical_static_parameters,PASS,25 matches,25 matches,UNSW-NB15 parameters vs historical static_and_quantisation.csv
+s2.historical_static_dense_macs,PASS,25 matches,25 matches,UNSW-NB15 dense_macs vs historical static_and_quantisation.csv
+s2.historical_static_serialized_bytes,PASS,25 matches,25 matches,UNSW-NB15 serialized_bytes vs historical static_and_quantisation.csv
+s2.historical_latency_rows,PASS,250,250,historical primary rounds for five neural models
+s2.historical_latency_s3litenet,PASS,49.9,49.901000,mean of 50 historical round medians (1 dp)
+s2.historical_latency_compact_mlp,PASS,25.1,25.132000,mean of 50 historical round medians (1 dp)
+s2.historical_latency_param_matched_mlp,PASS,25.4,25.363000,mean of 50 historical round medians (1 dp)
+s2.historical_latency_mlp,PASS,25.5,25.470000,mean of 50 historical round medians (1 dp)
+s2.raw_vs_parameter_fronts,PASS,identical membership,identical,"raw float32 bytes = 4P, so frontiers must agree"
+s2.fronts_rows,PASS,380,380,eligible model x dataset x metric x view rows
+s3.overlap_hash_vs_bytes_unsw_nb15,PASS,0,0,row-wise membership: 48-byte keys vs hash_pandas_object
+s3.overlap_vs_repo_novel_mask_unsw_nb15,PASS,0,0,unseen mask vs repository report.novel_test_mask
+s3.overlap_vs_manifest_unsw_nb15,PASS,0.050831029903,0.050831029903,overlap share vs manifest
+s3.overlap_hash_vs_bytes_nsl_kdd,PASS,0,0,row-wise membership: 48-byte keys vs hash_pandas_object
+s3.overlap_vs_repo_novel_mask_nsl_kdd,PASS,0,0,unseen mask vs repository report.novel_test_mask
+s3.overlap_vs_manifest_nsl_kdd,PASS,0.240854689296,0.240854689296,overlap share vs manifest
+s3.overlap_hash_vs_bytes_cic_ids2017,PASS,0,0,row-wise membership: 48-byte keys vs hash_pandas_object
+s3.overlap_vs_repo_novel_mask_cic_ids2017,PASS,0,0,unseen mask vs repository report.novel_test_mask
+s3.overlap_vs_manifest_cic_ids2017,PASS,0.283909998590,0.283909998590,overlap share vs manifest
+s3.overlap_hash_vs_bytes_ton_iot,PASS,0,0,row-wise membership: 48-byte keys vs hash_pandas_object
+s3.overlap_vs_repo_novel_mask_ton_iot,PASS,0,0,unseen mask vs repository report.novel_test_mask
+s3.overlap_vs_manifest_ton_iot,PASS,0.888995572625,0.888995572625,overlap share vs manifest
+s3.subsets_rows,PASS,1440,1440,180 runs x 8 populations
+s3.unseen_equals_freq0,PASS,identical,identical,unseen population reconciles with training-frequency bin 0
+s3.novel_rows_matched,PASS,180,180 matched of 180,historical unseen rows matched
+s3.novel_counts,PASS,equal,0,unseen row counts vs historical
+s3.novel_auroc_vs_historical,PASS,<= 1e-8,1.110e-16,unseen-subset auroc vs novel_test_subset_per_run.csv
+s3.novel_auprc_vs_historical,PASS,<= 1e-8,1.110e-16,unseen-subset auprc vs novel_test_subset_per_run.csv
+s3.novel_f1_vs_historical,PASS,<= 1e-8,1.110e-16,unseen-subset f1 vs novel_test_subset_per_run.csv
+s3.novel_brier_vs_historical,PASS,<= 1e-8,9.714e-17,unseen-subset brier vs novel_test_subset_per_run.csv
+s3.brier_row_weighted_reconstruction,PASS,< 1e-12,4.163e-17,full Brier = row-weighted overlap + unseen Brier
+s3.population_partition_rows,PASS,overlap + unseen = full,True,partition reconciles for every run
+s3.historical_overlap_pct_unsw_nb15,PASS,5.08,5.083103,overlap percentage (2 dp)
+s3.historical_overlap_pct_nsl_kdd,PASS,24.09,24.085469,overlap percentage (2 dp)
+s3.historical_overlap_pct_cic_ids2017,PASS,28.39,28.391000,overlap percentage (2 dp)
+s3.historical_overlap_pct_ton_iot,PASS,88.9,88.899557,overlap percentage (2 dp)
+s3.historical_ton_unseen,PASS,"2081/18747, 1799 positives","2081/18747, 1799 positives",TON-IoT unseen rows
+s3.historical_ton_full_positives,PASS,13963,13963,TON-IoT full-test positives
+s3.historical_ton_unseen_auroc,PASS,0.8632,0.8632390335,S3LiteNet TON-IoT unseen AUROC (4 dp)
+timing.historical_p50_from_raw,PASS,|p50 - raw p50| <= 0.05 us,max 0.0000,historical round p50 recomputed from retained per-call file
+timing.historical_calls,PASS,1000,1000,timed calls per round
+timing.rows,PASS,5350,5350,250 historical + 300 ablation + 4800 sweep arm-rounds
+timing.output_identity,PASS,<= 1e-5,6.166e-07,timed outputs vs saved probabilities (new sessions)
+timing.context_review_s3litenet,FLAG,|change| <= 10%,+11.22%,"ablation-session mean round median vs historical (core four); >10% triggers context review, not exclusion"
+timing.context_review_compact_mlp,PASS,|change| <= 10%,+0.31%,"ablation-session mean round median vs historical (core four); >10% triggers context review, not exclusion"
+timing.context_review_param_matched_mlp,PASS,|change| <= 10%,+2.26%,"ablation-session mean round median vs historical (core four); >10% triggers context review, not exclusion"
+timing.context_review_mlp,PASS,|change| <= 10%,-2.66%,"ablation-session mean round median vs historical (core four); >10% triggers context review, not exclusion"
+profile.share_totals,PASS,100 +/- 0.01,range 100.000000-100.000000,category shares per capture and view
+profile.nonnegative_self,PASS,>= 0,min event self 0.000 us,nonnegative self CPU times
+profile.rows,PASS,1350,1350,6 models x 5 seeds x 3 captures x (7 semantic + 8 operator)
+profile.instrumentation_identity,PASS,bitwise equal,30,"annotated copy vs native outputs on 1,100 inputs (30 checkpoints)"
+profile.excluded_events,INFO,recorded,0,events outside forward scopes excluded (profiler infrastructure / output handling)
+profile.unclassified_names,INFO,documented,aten::dropout|aten::resolve_conj,operator names mapped to 'other'
+profile.forward_scopes,PASS,100,100-100,forward scopes per capture
+memory.rows,PASS,75,75,60 model processes + 15 blank controls
+memory.delta_identities,PASS,exact,True,signed deltas reconstruct from phase values
+integrity.inventory_digest,PASS,7beee56cf30542edbf6d3790ef74b43ff49e00d2e34aedaf1cf112fa71bd42c4,7beee56cf30542edbf6d3790ef74b43ff49e00d2e34aedaf1cf112fa71bd42c4,"SHA-256 of sorted relative-path/hash list, before vs after"
+integrity.inventory_files,PASS,1284,1284,repository file count before vs after
+integrity.head,PASS,2f07ae26a457dc0230a42dba413a6b4f753c65f2,2f07ae26a457dc0230a42dba413a6b4f753c65f2,repository revision unchanged
+integrity.tracked_changes,PASS,none,none,no tracked-file modifications after execution
+integrity.protocol_hash,PASS,312e63598933b271e438ff052ca3d917409728e67ce286e1a7f525c1f67640b6,312e63598933b271e438ff052ca3d917409728e67ce286e1a7f525c1f67640b6,frozen protocol file unchanged since freeze

@@ -1,0 +1,12 @@
+runs dataset,model,seed,source,threshold,auroc,auprc,f1,brier
+paired dataset,comparator,metric,mean_diff,sd_diff,ci95_low,ci95_high,dz,min_diff,max_diff,n_positive,n_zero,n_negative,loo13,loo21,loo42,loo87,loo101,sign_stable,t_p,t_p_holm,wilcoxon_p,wilcoxon_p_holm,method
+costs dataset,model,seed,parameters,raw_bytes,dense_macs,serialized_bytes
+fronts dataset,metric,view,model,utility,primary_cost,secondary_cost,frontier,dominators,loo_front_count
+vectors dataset,split,rows,positives,unique_keys,excess_rows,repeated_rows,max_frequency,ambiguous_keys,ambiguous_rows,minority_rows
+overlap dataset,test_rows,overlap_rows,unseen_rows,overlap_positives,unseen_positives,train_ambiguous_test_rows,opposite_only_test_rows,hash_byte_disagreements
+subsets dataset,model,seed,population,rows,positives,prevalence,auroc,auprc,f1,brier,sparse
+timing session,batch,threads,seed,round,model,position,warmups,timed_calls,p50_us,p95_us,total_timed_us,amortized_us,records_per_s,max_abs_prob_diff
+profile model,seed,capture,view,category,forward_calls,event_count,self_cpu_us,self_us_per_call,share_pct
+observer model,seed,capture,forward_calls,native_wall_us,annotated_wall_us,profiled_wall_us
+memory model,seed,replicate,page_bytes,samples_active,median_poll_ms,max_poll_ms,baseline_bytes,loaded_bytes,warm_idle_bytes,load_peak_bytes,warmup_peak_bytes,active_peak_bytes,delta_load_bytes,delta_forward_bytes,delta_total_bytes
+checks check_id,status,expected,observed,explanation

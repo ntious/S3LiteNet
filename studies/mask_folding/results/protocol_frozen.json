@@ -1,0 +1,20 @@
+{
+  "frozen_before_execution": true,
+  "seeds": [13, 21, 42, 87, 101],
+  "datasets": ["unsw_nb15", "nsl_kdd", "cic_ids2017", "ton_iot"],
+  "allclose_probabilities": {"atol": 1e-6, "rtol": 1e-5},
+  "allclose_logits": {"atol": 1e-5, "rtol": 1e-5},
+  "probability_exceedance_thresholds": [1e-7, 1e-6, 1e-5, 1e-4, 1e-3],
+  "scoring_batch_convention": "repository training.predict_logits (batch 16384, torch.no_grad, eval) for both implementations; probabilities = float32 torch.sigmoid then float64, as in training.predict_proba",
+  "decision_threshold": "saved validation-selected threshold from metrics.json; positive at p >= threshold",
+  "latency": {"dataset": "unsw_nb15", "input_seed": 20261215, "schedule_seed": 20261216, "warmups": 100,
+              "timed_calls": 1000, "rounds_per_checkpoint": 10, "checkpoints": 5, "threads": 1, "interop_threads": 1,
+              "timer": "repository efficiency._time (perf_counter_ns around the forward call)",
+              "arms": ["s3litenet_original", "s3litenet_precomputed_mask", "s3litenet_folded", "compact_mlp",
+                       "param_matched_mlp", "mlp"]},
+  "paired_analysis": {"bootstrap_resamples": 10000, "bootstrap_seed": 20261218,
+                      "gap_fraction_min_denominator_us": 1.0,
+                      "block_bootstrap": "moving blocks of consecutive executed blocks (length 5) and seed-cluster bootstrap as sensitivity analyses"},
+  "profiling": {"captures": 3, "calls_per_capture": 100, "annotations": "none (unannotated operators) to limit observer effects",
+                "arms": ["s3litenet_original", "s3litenet_precomputed_mask", "s3litenet_folded"]}
+}

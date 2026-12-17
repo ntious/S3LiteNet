@@ -1,0 +1,65 @@
+{
+  "protocol_version": "1.0-local-freeze",
+  "specification": "S3LiteNet extended evaluation, local engineering specification v1.0",
+  "frozen_before_execution": true,
+  "datasets": ["unsw_nb15", "nsl_kdd", "cic_ids2017", "ton_iot"],
+  "seeds": [13, 21, 42, 87, 101],
+  "models": {
+    "primary6": ["s3litenet", "compact_mlp", "param_matched_mlp", "mlp", "tabnet", "lightgbm"],
+    "core4_timing": ["s3litenet", "compact_mlp", "param_matched_mlp", "mlp"],
+    "ablations": ["s3litenet_no_asb", "s3litenet_no_ssa"],
+    "follow_on": ["s3litenet_plus"]
+  },
+  "no_retraining": true,
+  "baseline_reconciliation": {
+    "threshold_grid": "0.01..0.99 step 0.01, positive at p >= t, first F1 maximiser, zero_division=0",
+    "metric_tolerance_abs": 1e-8,
+    "rescoring_flag_prob_abs": 1e-5,
+    "rescoring_batch_convention": "repository predict_proba (batch 16384, eval mode, soft masks); LightGBM native Booster.predict from checkpoint.txt",
+    "checkpoint_loading": "torch.load(map_location='cpu', weights_only=True), strict load_state_dict via repository load_checkpoint"
+  },
+  "inv1_paired": {
+    "difference": "S3LiteNet minus comparator, matched by seed",
+    "t_crit_df4": 2.7764451052,
+    "families": {"baseline": 20, "ablation": 8, "follow_on": 4},
+    "holm": "per dataset x test x family over all four metrics; cumulative max of (m-j+1)p(j) capped at 1",
+    "p_values": "repository stats.paired conventions (near-zero shortcut np.allclose(d,0) -> p=1; exact Wilcoxon when all d != 0, else scipy default with zero_method='wilcox')",
+    "ranks": "six primary models within dataset x metric x seed; average ranks for ties; rank 1 best; Brier lower is better"
+  },
+  "inv2_pareto": {
+    "utilities": ["auroc", "auprc", "f1", "neg_brier"],
+    "dominance": "Q(A)>=Q(B), all costs A<=B, at least one strict",
+    "views_all_datasets": ["parameters", "raw_bytes", "dense_macs", "serialized_bytes"],
+    "views_unsw_only": ["latency", "parameters_latency", "macs_latency"],
+    "latency_source": "historical primary float32 mean of 50 round medians (results/efficiency/latency_per_round.csv, group=primary)",
+    "serialized_bytes": "repository convention: torch.save(state_dict) to memory (efficiency.state_dict_bytes); checkpoint file sizes recorded separately",
+    "leave_one_seed_out": true
+  },
+  "inv3_overlap": {
+    "keys": "48-byte contiguous float32 row bytes (12 columns, signed zeros preserved), label excluded",
+    "cross_check": "pandas.util.hash_pandas_object(index=False) membership masks, row by row",
+    "populations": ["full", "overlap", "unseen", "freq0", "freq1", "freq2_5", "freq6_20", "freq21plus"],
+    "sparse_rule": "fewer than 20 positives or fewer than 20 negatives",
+    "threshold": "run-specific saved validation threshold"
+  },
+  "cpu_protocol": {
+    "dataset": "unsw_nb15 test split",
+    "input_seed": 20261215,
+    "schedule_seed": 20261216,
+    "batch1_rows": "default_rng(input_seed).choice(n_test, 1100, replace=False); first 100 warm-up, next 1000 timed",
+    "batchB_rows": "default_rng(input_seed): concatenated complete permutations until 1100*B indices; truncate; reshape (1100, B)",
+    "timer": "time.perf_counter_ns around net(x) only, via repository efficiency._time (gc.collect before arm, gc disabled inside, re-enabled in finally)",
+    "rounds_per_checkpoint": 10,
+    "quantiles": "numpy linear percentiles of per-call microseconds",
+    "one_worker_at_a_time": true
+  },
+  "inv4_ablation_session": {"models": ["s3litenet", "compact_mlp", "param_matched_mlp", "mlp", "s3litenet_no_ssa", "s3litenet_no_asb"], "threads": 1, "interop_threads": 1, "batch": 1, "expected_rows": 300, "context_review_threshold_pct": 10},
+  "inv5_profiling": {"models": ["s3litenet", "compact_mlp", "param_matched_mlp", "mlp", "s3litenet_no_ssa", "s3litenet_no_asb"], "warmups": 100, "captures": 3, "calls_per_capture": 100, "slices": "timed inputs [0:100], [100:200], [200:300]", "profiler": "torch.profiler.profile(activities=[CPU], record_shapes=False, with_stack=False, profile_memory=False)", "profiler_warmup": "one discarded capture before data collection", "observer_controls": "native, annotated-without-profiler, annotated-under-profiler loops of 100 calls, random order per triplet"},
+  "inv6_sweep": {"models": ["s3litenet", "compact_mlp", "param_matched_mlp", "mlp"], "batches": [1, 8, 16, 32, 64, 128], "intra_threads": [1, 2, 4, 8], "interop_threads": 1, "fresh_worker_per_thread_setting": true, "expected_rows": 4800},
+  "inv7_memory": {"models": ["s3litenet", "compact_mlp", "param_matched_mlp", "mlp"], "processes_per_model_seed": 3, "blank_per_seed": 3, "total_processes": 75, "poll_target_ms": 5, "phases_s": {"baseline_idle": 2, "loaded_idle": 2, "warm_idle": 2, "active_min": 5}, "sampler": "external parent process, Windows psapi K32GetProcessMemoryInfo (WorkingSetSize, PrivateUsage) via ctypes", "clock": "parent time.perf_counter marks all phase boundaries"},
+  "planned_deviations": [
+    "psutil is not installed in the original environment and the protocol is offline; the external sampler reads the same Windows counters (working set, private bytes) through psapi via ctypes.",
+    "Historical timing rows: total_timed_us is recomputed from the retained historical per-call file; max_abs_prob_diff is the historical per-arm (seed) maximum from the latency manifest, repeated on each round of that arm.",
+    "Process affinity, power plan and background processes are recorded but not changed (no machine-wide settings changes)."
+  ]
+}
