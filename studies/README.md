@@ -1,6 +1,6 @@
 # Post-hoc studies
 
-These two studies were specified after the primary results were known. They use the committed checkpoints, the
+These studies were specified after the primary results were known. They use the committed checkpoints, the
 processed data from `s3litenet prepare` and the predictions saved by `s3litenet run`. Nothing was retrained, re-tuned or
 re-selected, and nothing under `results/` was modified. They are reported in the article as supplementary analyses.
 
@@ -8,6 +8,7 @@ re-selected, and nothing under `results/` was modified. They are reported in the
 |---|---|
 | [`extended/`](extended/) | Rescoring and reconciliation of all 180 fits, seed sensitivity (including leave-one-seed-out), resource-specific Pareto fronts, train/test overlap, operator profiling, the ablation timing session, the batch-size × thread-count sweep and process memory. |
 | [`mask_folding/`](mask_folding/) | Mask-folded inference: agreement with the trained model, the batch-one folding timing session, the gap to the MLP baselines and operator profiles. |
+| [`folded_sweep/`](folded_sweep/) | Original, folded S3LiteNet and the compact MLP timed together at batch sizes 1–128 and 1, 2, 4 and 8 threads, with original-vs-folded checks at every batch size. |
 
 Each folder holds the scripts exactly as they were run, the aggregate outputs they produced, a full report
 (`REPORT.md`) and the figures. The scripts were not edited after the runs. Only the launchers (`extended/code/run.sh`,
@@ -40,6 +41,7 @@ machine-level detail. The scripts regenerate them.
 | Process memory | `extended/report/s8_*/memory.csv`, `memory_private.csv`; §9 |
 | Mask folding: 295 coefficients, prediction agreement, float64 check | `mask_folding/results/architecture_comparison.csv`, `numerical_agreement.csv`, `metric_differences.csv`, `float64_diagnostic.csv` (also reproduced by `s3litenet supplementary --only folding`) |
 | Folding latency: 6.65 µs, 13.6%, ratio 1.75 to the compact MLP | `mask_folding/logs/benchmark_*/latency_per_round.csv`; `mask_folding/results/paired_summary.csv`, `bootstrap_results.csv`, `gap_vs_compact.csv` |
+| Folded model across batch sizes and thread counts (folded/original and folded/compact MLP ratios, ranking) | `folded_sweep/runs/folded_sweep_20261217T084244Z/analysis/paired_ratios.csv`, `folding_saving.csv`, `latency_summary.csv`, `correctness_summary.csv`, `ranking.csv`; `folded_sweep/REPORT.md` |
 
 ## Running
 

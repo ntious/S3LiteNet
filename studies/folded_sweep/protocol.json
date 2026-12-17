@@ -1,0 +1,21 @@
+{
+  "study": "Folded S3LiteNet across batch sizes and thread counts (host CPU follow-up)",
+  "dataset": "unsw_nb15",
+  "seeds": [13, 21, 42, 87, 101],
+  "arms": ["s3litenet", "s3litenet_folded", "compact_mlp"],
+  "batch_sizes": [1, 8, 16, 32, 64, 128],
+  "threads": [1, 2, 4, 8],
+  "primary": {"threads": 1, "batch": 1},
+  "interop_threads": 1,
+  "n_rounds": 10,
+  "n_warmup": 100,
+  "n_timed": 1000,
+  "input_seed": 20261215,
+  "schedule_seed": 20261219,
+  "tolerances": {"logits": {"atol": 1e-05, "rtol": 1e-05}, "probabilities": {"atol": 1e-06, "rtol": 1e-05}},
+  "bootstrap": {"resamples": 10000, "seed": 20261218},
+  "ratios": ["s3litenet_folded/s3litenet", "s3litenet_folded/compact_mlp", "s3litenet/compact_mlp"],
+  "ratio_definition": "per (seed, round) block: round-median latency of numerator / denominator; median over 50 blocks; < 1 favours the numerator",
+  "timed_interval": "forward call on a prebuilt contiguous float32 tensor of shape B x 12 through the returned logit (efficiency._time); sigmoid and thresholding excluded",
+  "notes": "Input sequences identical to studies/extended timing_sweep (same input seed and construction). New session: absolute microseconds are not comparable with earlier sessions."
+}
